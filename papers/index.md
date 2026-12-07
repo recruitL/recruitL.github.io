@@ -6,7 +6,7 @@ permalink: /papers/
 
 <section class="paper-watch-home">
 <p>这里自动汇总 gr-qc、致密双星建模、LVK/LISA、QNM、相关天文/高能方向，以及 AI/知识库方向的论文与新闻线索。</p>
-<p><strong>最新日报：</strong><a href="/papers/2026-12-06/">2026-12-06</a>，收录 0 条；批阅候选 2 条。</p>
+<p><strong>最新日报：</strong><a href="/papers/2026-12-07/">2026-12-07</a>，收录 0 条；批阅候选 0 条。</p>
 </section>
 
 ## 关注范围
@@ -18,6 +18,7 @@ permalink: /papers/
 ## 历史日报
 
 <ul class="paper-history">
+<li><a href="/papers/2026-12-07/">2026-12-07</a> <span>0 条，2026-12-07 11:36 CST</span></li>
 <li><a href="/papers/2026-12-06/">2026-12-06</a> <span>0 条，2026-12-06 11:18 CST</span></li>
 <li><a href="/papers/2026-12-05/">2026-12-05</a> <span>29 条，2026-12-05 11:40 CST</span></li>
 <li><a href="/papers/2026-12-04/">2026-12-04</a> <span>45 条，2026-12-04 19:05 CST</span></li>
@@ -77,7 +78,6 @@ permalink: /papers/
 <li><a href="/papers/2026-10-10/">2026-10-10</a> <span>31 条，2026-10-10 09:48 CST</span></li>
 <li><a href="/papers/2026-10-09/">2026-10-09</a> <span>16 条，2026-10-09 10:16 CST</span></li>
 <li><a href="/papers/2026-10-08/">2026-10-08</a> <span>16 条，2026-10-08 10:04 CST</span></li>
-<li><a href="/papers/2026-10-07/">2026-10-07</a> <span>45 条，2026-10-07 09:37 CST</span></li>
 </ul>
 
 ## 自动化
