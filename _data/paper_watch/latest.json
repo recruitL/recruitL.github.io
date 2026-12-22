@@ -1,8 +1,11 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21 09:21 CST",
-  "window": "2026-12-20 00:00 至 2026-12-22 00:00 Asia/Shanghai",
-  "counts": {},
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 11:22 CST",
+  "window": "2026-12-21 00:00 至 2026-12-23 00:00 Asia/Shanghai",
+  "counts": {
+    "recommended": 1,
+    "related": 26
+  },
   "source_statuses": [
     {
       "source": "arXiv gr-qc",
@@ -12,7 +15,7 @@
     {
       "source": "arXiv GW/compact related",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "arXiv AI radar",
@@ -22,7 +25,7 @@
     {
       "source": "Nature RSS",
       "ok": true,
-      "count": 0
+      "count": 9
     },
     {
       "source": "Science RSS",
@@ -32,12 +35,12 @@
     {
       "source": "Physical Review Letters RSS",
       "ok": true,
-      "count": 0
+      "count": 8
     },
     {
       "source": "PRL Editors' Suggestions: Cosmology/Astrophysics/Gravitation + Particles/Fields RSS",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "Living Reviews in Relativity RSS",
@@ -52,7 +55,7 @@
     {
       "source": "Nature Crossref",
       "ok": true,
-      "count": 1
+      "count": 9
     },
     {
       "source": "Science Crossref",
@@ -62,7 +65,7 @@
     {
       "source": "Physical Review Letters Crossref",
       "ok": true,
-      "count": 0
+      "count": 18
     },
     {
       "source": "Living Reviews in Relativity Crossref",
@@ -75,9 +78,921 @@
       "error": "skipped: OPENAI_API_KEY not set or --no-ai"
     }
   ],
-  "total_papers": 0,
-  "total_review_candidates": 1,
-  "report_path": "/papers/2026-12-21/",
-  "review_path": "_paper_reviews/2026-12-21.md",
-  "papers": []
+  "total_papers": 27,
+  "total_review_candidates": 45,
+  "report_path": "/papers/2026-12-22/",
+  "review_path": "_paper_reviews/2026-12-22.md",
+  "papers": [
+    {
+      "uid": "doi:10.1103/ylgj-9jbb",
+      "title": "Probing axion dark matter via the chiral magnetic effect in zero-bias Weyl semimetals",
+      "authors": [
+        "Debajit Bose",
+        "Prataya Chandra",
+        "Sudhansu S. Mandal",
+        "Tirtha Sankar Ray"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/ylgj-9jbb",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/ylgj-9jbb",
+      "journal": "Physical Review Letters",
+      "score": 55,
+      "priority": "recommended",
+      "area": "related",
+      "tags": [
+        "gr-qc 相关方向",
+        "天文/高能相关"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "dark matter"
+      ],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：gr-qc 相关方向、天文/高能相关。",
+        "method_or_signal": "dark matter",
+        "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/qhjj-vlzy",
+      "title": "Finite spectral recurrences for loop integrals in de Sitter and anti–de Sitter space",
+      "authors": [
+        "Bruce A. Bassett",
+        "Sergio L. Cacciatori",
+        "Ugo Moschella"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/qhjj-vlzy",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/qhjj-vlzy",
+      "journal": "Physical Review Letters",
+      "score": 38,
+      "priority": "related",
+      "area": "related",
+      "tags": [
+        "gr-qc 相关方向"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "de Sitter"
+      ],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：gr-qc 相关方向。",
+        "method_or_signal": "de Sitter",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "http://link.aps.org/doi/10.1103/smcg-h16w",
+      "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
+      "authors": [
+        "Peiyuan Chen et al. (PandaX Collaboration)"
+      ],
+      "abstract": "Author(s): Peiyuan Chen et al. (PandaX Collaboration) A 2.2 σ indication of solar neutrino–electron scattering below Borexino’s 165 keV threshold comes from combined PandaX-4T liquid-xenon data, consistent with standard solar model predictions. [Phys. Rev. Lett. 137, 261801] Published Mon Dec 21, 2026",
+      "url": "http://link.aps.org/doi/10.1103/smcg-h16w",
+      "source": "PRL Editors' Suggestions: Cosmology/Astrophysics/Gravitation + Particles/Fields, Physical Review Letters",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T18:00:00+08:00",
+      "updated": "2026-12-21T18:00:00+08:00",
+      "categories": [
+        "Particles and Fields"
+      ],
+      "doi": "",
+      "journal": "Physical Review Letters",
+      "score": 35,
+      "priority": "related",
+      "area": "related",
+      "tags": [
+        "天文/高能相关"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "neutrino"
+      ],
+      "analysis": {
+        "zh_summary": "Author(s): Peiyuan Chen et al.",
+        "why_relevant": "匹配关注项：天文/高能相关。",
+        "method_or_signal": "neutrino",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/smcg-h16w",
+      "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
+      "authors": [
+        "Peiyuan Chen",
+        "Wei Chen",
+        "Xiaohua Chen",
+        "Xun Chen",
+        "Yunhua Chen",
+        "Chen Cheng",
+        "Xiangyi Cui",
+        "Yuxin Cui"
+      ],
+      "abstract": "We report a search for the solar proton-proton ( p p ) neutrino flux via neutrino-electron elastic scattering using the PandaX-4T Run 2 dataset collected between 2024 and 2026, corresponding to an exposure of 1.9 tonne-yr. Before Run 2 data taking, the detector underwent a series of upgrades to improve its response and background conditions. Time variations of radioactive noble-gas impurities are constrained using the physics data themselves, complemented by measurements from the gas-assay system. The analysis introduced improvements in the data processing chain, detector response characterization, and background models. A blind spectral analysis was then performed on the electronic-recoil data across a wide energy range from 20 to 1000 keV. In combination with the Run 0 data published earlier, the p p neutrino flux is derived to be ( 8.5 ± 3.5 ) × 10 10 cm − 2 s − 1 , consistent with the prediction of the standard solar model. The combined dataset yields a 2.2 σ statistical significance for solar neutrino-electron scattering, representing the first positive indication obtained using data below the Borexino analysis threshold of 165 keV.",
+      "url": "https://doi.org/10.1103/smcg-h16w",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/smcg-h16w",
+      "journal": "Physical Review Letters",
+      "score": 35,
+      "priority": "related",
+      "area": "related",
+      "tags": [
+        "天文/高能相关"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "neutrino"
+      ],
+      "analysis": {
+        "zh_summary": "We report a search for the solar proton-proton ( p p ) neutrino flux via neutrino-electron elastic scattering using the PandaX-4T Run 2 dataset collected between 2024 and 2026, corresponding to an exposure of 1.9 tonne-yr.",
+        "why_relevant": "匹配关注项：天文/高能相关。",
+        "method_or_signal": "neutrino",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.31365v1",
+      "title": "Neutrino Mass Ordering Without Prior Hypothesis Testing",
+      "authors": [
+        "Jinjing Li",
+        "Jianglai Liu"
+      ],
+      "abstract": "Neutrino oscillation experiments sensitive to the \"atmospheric neutrino mass splitting\" effectively probe different combinations of $|Δm^2_{31}|$ and $|Δm^2_{32}|$. Combining global measurements of these parameters enables a direct determination of the neutrino mass ordering (MO), where $|Δm^2_{31}| > |Δm^2_{32}|$ indicates the normal ordering (NO) and vice versa for the inverted ordering (IO). In this paper, we combine measurements from JUNO and Daya Bay with accelerator and atmospheric neutrino data without using their internal MO sensitivity. Projected onto the difference $|Δm^2_{31}|-|Δm^2_{32}|$, the combined best fit lies 0.32$σ$ from NO and 2.69$σ$ from IO, indicating a moderate preference for NO. We observe that JUNO plays the dominant role in breaking the degeneracy among the datasets. By recasting published results into two-dimensional constraints free of prior ordering assumptions, this approach isolates the standalone external sensitivity and offers a direct way to visualize the MO.",
+      "url": "https://arxiv.org/abs/2612.31365v1",
+      "source": "arXiv GW/compact related",
+      "source_kind": "arxiv_related",
+      "published": "2026-12-22T00:39:47+08:00",
+      "updated": "2026-12-22T00:39:47+08:00",
+      "categories": [
+        "hep-ph",
+        "hep-ex"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 29,
+      "priority": "related",
+      "area": "related",
+      "tags": [
+        "天文/高能相关"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "neutrino"
+      ],
+      "analysis": {
+        "zh_summary": "Neutrino oscillation experiments sensitive to the \"atmospheric neutrino mass splitting\" effectively probe different combinations of $|Δm^2_{31}|$ and $|Δm^2_{32}|$.",
+        "why_relevant": "匹配关注项：天文/高能相关。",
+        "method_or_signal": "neutrino",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "http://link.aps.org/doi/10.1103/zw6b-bmm1",
+      "title": "Relativistic Lindblad Description of the Electron’s Radiative Dynamics",
+      "authors": [
+        "Andre G. Campos, Karen Z. Hatsagortsyan, and Christoph H. Keitel"
+      ],
+      "abstract": "Author(s): Andre G. Campos, Karen Z. Hatsagortsyan, and Christoph H. Keitel An effective model for describing the relativistic quantum dynamics of a radiating electron is developed via a relativistic generalization of the Lindblad master equation. By incorporating both energy-momentum loss due to photon emissions via the Baier-Katkov approach and vacuum fluctuations into th… [Phys. Rev. Lett. 137, 263201] Published Mon Dec 21, 2026",
+      "url": "http://link.aps.org/doi/10.1103/zw6b-bmm1",
+      "source": "Physical Review Letters",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T18:00:00+08:00",
+      "updated": "2026-12-21T18:00:00+08:00",
+      "categories": [
+        "Atomic, Molecular, and Optical Physics",
+        "Atomic, Molecular, and Optical Physics"
+      ],
+      "doi": "",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Author(s): Andre G.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "http://link.aps.org/doi/10.1103/6v3g-18gz",
+      "title": "Modeling Ultrarelativistic Streaming Plasma Instabilities under the Quasistatic Approximation",
+      "authors": [
+        "P. San Miguel Claveria, Q. Labro, X. Davoine, A. Matheron, M. Tamburini, S. Corde, L. Gremillet, and F. Fiuza"
+      ],
+      "abstract": "Author(s): P. San Miguel Claveria, Q. Labro, X. Davoine, A. Matheron, M. Tamburini, S. Corde, L. Gremillet, and F. Fiuza Plasma streaming instabilities excited by relativistic charged particle beams play a pivotal role in astrophysical and laboratory environments. Their numerical study, however, is challenged by the disparity in spatiotemporal scales between the background plasma and beam particles, which can differ b… [Phys. Rev. Lett. 137, 265201] Published Mon Dec 21, 2026",
+      "url": "http://link.aps.org/doi/10.1103/6v3g-18gz",
+      "source": "Physical Review Letters",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T18:00:00+08:00",
+      "updated": "2026-12-21T18:00:00+08:00",
+      "categories": [
+        "Plasma and Solar Physics, Accelerators and Beams",
+        "Plasma and Solar Physics, Accelerators and Beams"
+      ],
+      "doi": "",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Author(s): P.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "http://link.aps.org/doi/10.1103/yfm7-h4nw",
+      "title": "Intermittent Bursts of Ions in Atom Probe Tomography",
+      "authors": [
+        "Tero Mäkinen, Aslam Shaikh, Marouane Mejres, Allisson Saiter-Fourcin, Nicolas Delpouve, François Vurpillot, Mikko J. Alava, and Ivan V. Lomakin"
+      ],
+      "abstract": "Author(s): Tero Mäkinen, Aslam Shaikh, Marouane Mejres, Allisson Saiter-Fourcin, Nicolas Delpouve, François Vurpillot, Mikko J. Alava, and Ivan V. Lomakin Atom probe tomography (APT) provides three-dimensional compositional maps at near-atomic resolution, but its accuracy is limited by the dynamics of field evaporation. Here we show that ion emission in APT occurs in intermittent bursts with strong spatiotemporal correlations. High-field atoms act as … [Phys. Rev. Lett. 137, 266201] Published Mon Dec 21, 2026",
+      "url": "http://link.aps.org/doi/10.1103/yfm7-h4nw",
+      "source": "Physical Review Letters",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T18:00:00+08:00",
+      "updated": "2026-12-21T18:00:00+08:00",
+      "categories": [
+        "Condensed Matter and Materials",
+        "Condensed Matter and Materials"
+      ],
+      "doi": "",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Author(s): Tero Mäkinen, Aslam Shaikh, Marouane Mejres, Allisson Saiter-Fourcin, Nicolas Delpouve, François Vurpillot, Mikko J.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "http://link.aps.org/doi/10.1103/s8yg-g2jd",
+      "title": "Magnetic-Free Quantum Interference and Universal Josephson Diode Effect Driven by Superfluid Momentum",
+      "authors": [
+        "Haowei Ye, Wenxue He, Kaixuan Fan, Yingpeng Zhang, Shijin Li, Yu Pan, Dechao Geng, Fan Yang, Kenji Watanabe, Takashi Taniguchi, and Hechen Ren"
+      ],
+      "abstract": "Author(s): Haowei Ye, Wenxue He, Kaixuan Fan, Yingpeng Zhang, Shijin Li, Yu Pan, Dechao Geng, Fan Yang, Kenji Watanabe, Takashi Taniguchi, and Hechen Ren In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Josephson junctions. [Phys. Rev. Lett. 137, 266301] Published Mon Dec 21, 2026",
+      "url": "http://link.aps.org/doi/10.1103/s8yg-g2jd",
+      "source": "Physical Review Letters",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T18:00:00+08:00",
+      "updated": "2026-12-21T18:00:00+08:00",
+      "categories": [
+        "Condensed Matter and Materials",
+        "Condensed Matter and Materials"
+      ],
+      "doi": "",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Author(s): Haowei Ye, Wenxue He, Kaixuan Fan, Yingpeng Zhang, Shijin Li, Yu Pan, Dechao Geng, Fan Yang, Kenji Watanabe, Takashi Taniguchi, and Hechen Ren In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Josephson junctions.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "http://link.aps.org/doi/10.1103/krz9-cjx5",
+      "title": "Chiral Polar-Nematic Charge Density Wave and Superconductivity in Kagome Metals",
+      "authors": [
+        "Xingwei Shi, Geng Li, Zhan Wang, Chuqi Zhang, Ke Zhu, Keyu Zeng, Zikun Tang, Li Huang, Zhen Zhao, Jianping Sun, Xiao Liu, Jin-Guang Cheng, Chengmin Shen, Shu Ping Lau, Kian Ping Loh, Haitao Yang, Xiao Lin, Ziqiang Wang, and Hong-Jun Gao"
+      ],
+      "abstract": "Author(s): Xingwei Shi, Geng Li, Zhan Wang, Chuqi Zhang, Ke Zhu, Keyu Zeng, Zikun Tang, Li Huang, Zhen Zhao, Jianping Sun, Xiao Liu, Jin-Guang Cheng, Chengmin Shen, Shu Ping Lau, Kian Ping Loh, Haitao Yang, Xiao Lin, Ziqiang Wang, and Hong-Jun Gao The nonmagnetic kagome metals $A{\\mathrm{V}}_{3}{\\text{Sb}}_{5}$ ($\\mathrm{A}=\\mathrm{K}$, Rb, Cs) exhibit highly unconventional charge density wave (CDW) and superconducting states that show close ties to chirality, electron nematicity, time-reversal symmetry breaking, and other exotic collective o… [Phys. Rev. Lett. 137, 266401] Published Mon Dec 21, 2026",
+      "url": "http://link.aps.org/doi/10.1103/krz9-cjx5",
+      "source": "Physical Review Letters",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T18:00:00+08:00",
+      "updated": "2026-12-21T18:00:00+08:00",
+      "categories": [
+        "Condensed Matter and Materials",
+        "Condensed Matter and Materials"
+      ],
+      "doi": "",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Author(s): Xingwei Shi, Geng Li, Zhan Wang, Chuqi Zhang, Ke Zhu, Keyu Zeng, Zikun Tang, Li Huang, Zhen Zhao, Jianping Sun, Xiao Liu, Jin-Guang Cheng, Chengmin Shen, Shu Ping Lau, Kian Ping Loh, Haitao Yang, Xiao Lin, Ziqiang Wang, and Hong-Jun Gao The nonmagnetic kagome metals $A{\\mathrm{V}}_{3}{\\text{Sb}}_{5}$ ($\\mathrm{A}=\\mathrm{K}$, Rb, Cs) exhibit high...",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "http://link.aps.org/doi/10.1103/km2z-v3cw",
+      "title": "Quantum Oscillation Signatures of ${\\mathcal{Z}}_{2}$ Monopole Charge in Nodal-Ring Semimetals",
+      "authors": [
+        "Aravind Karthigeyan, Yoonseok Hwang, Bohm-Jung Yang, and Junyeong Ahn"
+      ],
+      "abstract": "Author(s): Aravind Karthigeyan, Yoonseok Hwang, Bohm-Jung Yang, and Junyeong Ahn Topological semimetals host band nodes characterized by quantized invariants that can appear in bulk responses, yet some invariants remain hidden from standard probes. In particular, band nodes can carry secondary topological charges whose transport signatures are still largely unexplored. Here we s… [Phys. Rev. Lett. 137, 266601] Published Mon Dec 21, 2026",
+      "url": "http://link.aps.org/doi/10.1103/km2z-v3cw",
+      "source": "Physical Review Letters",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T18:00:00+08:00",
+      "updated": "2026-12-21T18:00:00+08:00",
+      "categories": [
+        "Condensed Matter and Materials",
+        "Condensed Matter and Materials"
+      ],
+      "doi": "",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Author(s): Aravind Karthigeyan, Yoonseok Hwang, Bohm-Jung Yang, and Junyeong Ahn Topological semimetals host band nodes characterized by quantized invariants that can appear in bulk responses, yet some invariants remain hidden from standard probes.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "http://link.aps.org/doi/10.1103/ttlv-f17t",
+      "title": "Unified Light-Matter Metric of Molecular and Nanophotonic Chirality",
+      "authors": [
+        "Kevin N. Moser, Marc R. Bourgeois, and David J. Masiello"
+      ],
+      "abstract": "Author(s): Kevin N. Moser, Marc R. Bourgeois, and David J. Masiello Signatures of a material object’s broken inversion symmetry within its intrinsic excitations and associated optical fields have largely evaded characterization from a perspective that evenly accounts for the inseparability between matter and field dynamics. Here, we formulate a complex-valued, time-… [Phys. Rev. Lett. 137, 266901] Published Mon Dec 21, 2026",
+      "url": "http://link.aps.org/doi/10.1103/ttlv-f17t",
+      "source": "Physical Review Letters",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T18:00:00+08:00",
+      "updated": "2026-12-21T18:00:00+08:00",
+      "categories": [
+        "Condensed Matter and Materials",
+        "Condensed Matter and Materials"
+      ],
+      "doi": "",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Author(s): Kevin N.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/ttlv-f17t",
+      "title": "Unified Light-Matter Metric of Molecular and Nanophotonic Chirality",
+      "authors": [
+        "Kevin N. Moser",
+        "Marc R. Bourgeois",
+        "David J. Masiello"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/ttlv-f17t",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/ttlv-f17t",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/4ny7-lkpz",
+      "title": "Isothermal compression of a Fermi gas to deep quantum degeneracy",
+      "authors": [
+        "Kirill Karpov",
+        "Jonas Auch",
+        "Eduard Heidt",
+        "Florian Kiesel",
+        "Alexandre De Martino",
+        "Christian Groß"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/4ny7-lkpz",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/4ny7-lkpz",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/zbzf-h93g",
+      "title": "Density-protected states in active matter under virtual confinement",
+      "authors": [
+        "Giuseppe Fava",
+        "Francesco Ginelli",
+        "Benoiît Mahault"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/zbzf-h93g",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/zbzf-h93g",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/h3bc-m5zw",
+      "title": "Spectral invariance and exceptional-point robustness under interlayer sliding",
+      "authors": [
+        "Keren Wang",
+        "Zuhai Ma",
+        "Jing Du",
+        "Yanhui Deng",
+        "Zhangkai Zhou",
+        "Francisco J. García-Vidal",
+        "Wei Wang"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/h3bc-m5zw",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/h3bc-m5zw",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/km2z-v3cw",
+      "title": "Quantum Oscillation Signatures of Z 2 Monopole Charge in Nodal-Ring Semimetals",
+      "authors": [
+        "Aravind Karthigeyan",
+        "Yoonseok Hwang",
+        "Bohm-Jung Yang",
+        "Junyeong Ahn"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/km2z-v3cw",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/km2z-v3cw",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/yfm7-h4nw",
+      "title": "Intermittent Bursts of Ions in Atom Probe Tomography",
+      "authors": [
+        "Tero Mäkinen",
+        "Aslam Shaikh",
+        "Marouane Mejres",
+        "Allisson Saiter-Fourcin",
+        "Nicolas Delpouve",
+        "François Vurpillot",
+        "Mikko J. Alava",
+        "Ivan V. Lomakin"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/yfm7-h4nw",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/yfm7-h4nw",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/zw6b-bmm1",
+      "title": "Relativistic Lindblad Description of the Electron’s Radiative Dynamics",
+      "authors": [
+        "Andre G. Campos",
+        "Karen Z. Hatsagortsyan",
+        "Christoph H. Keitel"
+      ],
+      "abstract": "An effective model for describing the relativistic quantum dynamics of a radiating electron is developed via a relativistic generalization of the Lindblad master equation. By incorporating both energy-momentum loss due to photon emissions via the Baier-Katkov approach and vacuum fluctuations into the Dirac equation within an open quantum system framework, our model captures the Zitterbewegung of the electron, ensuing noncommutativity of its effective spatial coordinates, and provides the quantum analog of the Landau-Lifshitz (LL) classical equation of motion with radiation reaction. We develop the corresponding phase-space representation via the relativistic Wigner function and derive the semiclassical limit. The latter elucidates the signature of quantum vacuum fluctuations in the LL equation and in the corrected Sokolov equation. Our results offer a rigorous framework for investigating quantum radiation reaction effects in strong laser fields.",
+      "url": "https://doi.org/10.1103/zw6b-bmm1",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/zw6b-bmm1",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "An effective model for describing the relativistic quantum dynamics of a radiating electron is developed via a relativistic generalization of the Lindblad master equation.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/2pl8-bscm",
+      "title": "Search for top quark flavor-changing neutral currents in multilepton final states using an effective field theory approach in proton-proton collisions at s = 13 TeV",
+      "authors": [
+        "A. Gevorgyan",
+        "A. Hayrapetyan",
+        "V. Makarenko",
+        "A. Tumasyan",
+        "P. S. Hussain",
+        "M. Sonawane",
+        "W. Adam",
+        "L. Benato"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/2pl8-bscm",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/2pl8-bscm",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/hmvf-syqq",
+      "title": "Dissipation-Induced Threshold on Integrability Footprints",
+      "authors": [
+        "Rodrigo M. C. Pereira",
+        "Nadir Samos Sáenz de Buruaga",
+        "Kristian Wold",
+        "Heine Olsson Aabø",
+        "Lucas Sá",
+        "Sergey Denisov",
+        "Pedro Ribeiro"
+      ],
+      "abstract": "The presence of a dissipative environment substantially disrupts unitary evolution. Nevertheless, key features of the evolution, such as its integrable or chaotic nature, are not immediately erased by dissipation. To understand this, we model environment-induced dissipation as a convex combination of unitary evolution and a random Kraus map, and examine how signatures of integrability gradually fade with increasing dissipation strength. Our analysis shows that in the weakly dissipative regime, the complex eigenvalue spectrum organizes into well-defined, high-density clusters. We estimate the critical dissipation threshold beyond which these clusters disappear, rendering the dynamics indistinguishable from chaotic evolution. This threshold depends only on the number of spectral clusters and the rank of the Kraus map. To characterize this transition, we introduce the eigenvalue angular velocity as a diagnostic of integrability loss. We illustrate our findings using several integrable quantum circuits, including the dissipative quantum Fourier transform. Our results provide a quantitative picture of how noise gradually erases the footprints of unitary integrability in open quantum systems.",
+      "url": "https://doi.org/10.1103/hmvf-syqq",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/hmvf-syqq",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "The presence of a dissipative environment substantially disrupts unitary evolution.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/krz9-cjx5",
+      "title": "Chiral Polar-Nematic Charge Density Wave and Superconductivity in Kagome Metals",
+      "authors": [
+        "Xingwei Shi",
+        "Geng Li",
+        "Zhan Wang",
+        "Chuqi Zhang",
+        "Ke Zhu",
+        "Keyu Zeng",
+        "Zikun Tang",
+        "Li Huang"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/krz9-cjx5",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/krz9-cjx5",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/rjq2-kt9c",
+      "title": "Quantum-geometry adaptiveness and bosonic Laughlin and Moore-Read states in non-Chern flat bands",
+      "authors": [
+        "Hongyu Lu",
+        "Wang Yao"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/rjq2-kt9c",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/rjq2-kt9c",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/x8cc-dvz1",
+      "title": "Unitary time evolution and vacuum for a quantum stable ghost",
+      "authors": [
+        "Cédric Deffayet",
+        "Atabak Fathe Jalali",
+        "Aaron Held",
+        "Shinji Mukohyama",
+        "Alexander Vikman"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/x8cc-dvz1",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/x8cc-dvz1",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/s8yg-g2jd",
+      "title": "Magnetic-Free Quantum Interference and Universal Josephson Diode Effect Driven by Superfluid Momentum",
+      "authors": [
+        "Haowei Ye",
+        "Wenxue He",
+        "Kaixuan Fan",
+        "Yingpeng Zhang",
+        "Shijin Li",
+        "Yu Pan",
+        "Dechao Geng",
+        "Fan Yang"
+      ],
+      "abstract": "Josephson quantum interference has hitherto been tethered to magnetic fields. Moreover, the Josephson diode effect (JDE) is often deemed anomalous and tied to broken symmetries in exotic phases. In planar Josephson junctions made with Bi 2 O 2 Se and bilayer graphene, we show that the JDE is a natural extension of the Josephson effect achievable through a universal mechanism. We replace magnetic fields with current-induced superfluid momentum generated in high-kinetic-inductance superconducting leads. This enables all-electric quantum interference and provides a magnetic-free, phase-sensitive probe for novel materials with unconventional superconductivity.",
+      "url": "https://doi.org/10.1103/s8yg-g2jd",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/s8yg-g2jd",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Josephson quantum interference has hitherto been tethered to magnetic fields.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/ypmc-r43x",
+      "title": "Quantum-mechanical model for the M5-brane",
+      "authors": [
+        "Manuel Artime",
+        "Ralph Blumenhagen",
+        "Thomas Raml"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1103/ypmc-r43x",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/ypmc-r43x",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "doi:10.1103/6v3g-18gz",
+      "title": "Modeling Ultrarelativistic Streaming Plasma Instabilities under the Quasistatic Approximation",
+      "authors": [
+        "P. San Miguel Claveria",
+        "Q. Labro",
+        "X. Davoine",
+        "A. Matheron",
+        "M. Tamburini",
+        "S. Corde",
+        "L. Gremillet",
+        "F. Fiuza"
+      ],
+      "abstract": "Plasma streaming instabilities excited by relativistic charged particle beams play a pivotal role in astrophysical and laboratory environments. Their numerical study, however, is challenged by the disparity in spatiotemporal scales between the background plasma and beam particles, which can differ by several orders of magnitude for tenuous, ultrarelativistic beams. Here, we exploit the quasistatic approximation (QSA) to develop a new theoretical framework capable of capturing the full unstable spectrum in the spatiotemporal regime relevant for beams that continuously encounter unperturbed plasma at their leading edge. Within this linear, fully electromagnetic model, we uncover a previously unreported spatiotemporal evolution of the current filamentation instability and elucidate its interplay with the oblique two-stream instability, predicting the dominance of filamentation in the vicinity of the beam front. The good agreement between theory, kinetic particle-in-cell (PIC) simulations, and QSA-based PIC simulations validates the robustness of the approach. By pushing QSA-based PIC simulations to extremely dilute electron-positron beams, such as those found in blazar jets, we demonstrate their unique ability to capture the rich nonlinear dynamics of streaming instabilities in parameter regimes previously inaccessible to kinetic simulations.",
+      "url": "https://doi.org/10.1103/6v3g-18gz",
+      "source": "Physical Review Letters Crossref",
+      "source_kind": "journal_physics",
+      "published": "2026-12-21T08:00:00+08:00",
+      "updated": "2026-12-21T08:00:00+08:00",
+      "categories": [],
+      "doi": "10.1103/6v3g-18gz",
+      "journal": "Physical Review Letters",
+      "score": 18,
+      "priority": "related",
+      "area": "related",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Plasma streaming instabilities excited by relativistic charged particle beams play a pivotal role in astrophysical and laboratory environments.",
+        "why_relevant": "匹配关注项：来源优先级。",
+        "method_or_signal": "Physical Review Letters Crossref",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    }
+  ]
 }
