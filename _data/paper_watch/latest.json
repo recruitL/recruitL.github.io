@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25 10:39 CST",
-  "window": "2026-12-24 00:00 至 2026-12-26 00:00 Asia/Shanghai",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26 10:25 CST",
+  "window": "2026-12-25 00:00 至 2026-12-27 00:00 Asia/Shanghai",
   "counts": {
-    "must-read": 3,
-    "recommended": 12,
+    "must-read": 2,
+    "recommended": 5,
     "ai-news": 6,
-    "related": 24
+    "related": 17
   },
   "source_statuses": [
     {
       "source": "arXiv gr-qc",
       "ok": true,
-      "count": 19
+      "count": 10
     },
     {
       "source": "arXiv GW/compact related",
       "ok": true,
-      "count": 55
+      "count": 28
     },
     {
       "source": "arXiv AI radar",
@@ -26,13 +26,13 @@
     },
     {
       "source": "Nature RSS",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "source": "Science RSS",
       "ok": true,
-      "count": 38
+      "count": 0
     },
     {
       "source": "Physical Review Letters RSS",
@@ -62,12 +62,12 @@
     {
       "source": "Science Crossref",
       "ok": true,
-      "count": 20
+      "count": 0
     },
     {
       "source": "Physical Review Letters Crossref",
       "ok": true,
-      "count": 22
+      "count": 0
     },
     {
       "source": "Living Reviews in Relativity Crossref",
@@ -80,155 +80,110 @@
       "error": "skipped: OPENAI_API_KEY not set or --no-ai"
     }
   ],
-  "total_papers": 45,
-  "total_review_candidates": 80,
-  "report_path": "/papers/2026-12-25/",
-  "review_path": "_paper_reviews/2026-12-25.md",
+  "total_papers": 30,
+  "total_review_candidates": 67,
+  "report_path": "/papers/2026-12-26/",
+  "review_path": "_paper_reviews/2026-12-26.md",
   "papers": [
     {
-      "uid": "arxiv:2612.39412v1",
-      "title": "Gravitational-Wave Echoes of a Hubble Drop during Inflation",
+      "uid": "arxiv:2612.41258v1",
+      "title": "Two-body gravity from self-consistent matching of nonlinear fields",
       "authors": [
-        "Huilong Tian",
-        "Anna Tokareva"
+        "Jia Liu",
+        "Xiaolin Ma",
+        "Xiao-Ping Wang",
+        "Jing-Jun Zhang"
       ],
-      "abstract": "How much can gravitational waves reveal about the expansion history of the inflationary Universe? We show that a rapid drop in the Hubble rate can produce a potentially observable gravitational-wave background through the amplification of scalar perturbations. We develop an analytical description of this mechanism and determine the largest signals compatible with perturbative control and causality. For a CMB-normalised initial spectrum, our consistency conditions limit the curvature power spectrum to approximately $10^{-3}$ in the absence of higher-derivative corrections, while leaving gravitational-wave signals within the projected reach of future detectors. We further establish when the expansion history alone determines the signal in multifield inflation. In two explicit models, the single-field prediction reproduces the induced peak to within 0.06% in one case and underestimates it by more than thirteen orders of magnitude in the other.",
-      "url": "https://arxiv.org/abs/2612.39412v1",
-      "source": "arXiv gr-qc",
+      "abstract": "In Einstein gravity, the gravitational field itself gravitates. We construct the static interaction of two non-spinning point masses with total mass $M=m_1+m_2$ by matching their nonlinear responses in a common exterior. The multipoles generated at either mass form the incident field at the other. This static analogue of multiple scattering determines the force from a single regular field gradient. In harmonic coordinates, the construction yields rational coefficients at every order in Newton's constant $G$. We calculate the potential through $G^{36}$ and obtain an all-order integral representation at any fixed self-force order. Three functions of the separation $r$ reproduce the potential to within 7.124 parts per million for all mass ratios, including equal masses, when $GM/(rc^2)\\leq 0.12$. For moving masses, the binding energy and pericentre advance determine two four-loop contributions to the scattering angle induced by a single gravitational deflection. We obtain the complete second-order self-force contribution to the retarded scattering half-angle at sixth post-Minkowskian and sixth post-Newtonian order.",
+      "url": "https://arxiv.org/abs/2612.41258v1",
+      "source": "arXiv GW/compact related, arXiv gr-qc",
       "source_kind": "arxiv_core",
-      "published": "2026-12-24T00:05:55+08:00",
-      "updated": "2026-12-24T00:05:55+08:00",
+      "published": "2026-12-25T01:04:15+08:00",
+      "updated": "2026-12-25T01:04:15+08:00",
       "categories": [
-        "hep-th",
-        "gr-qc"
+        "gr-qc",
+        "hep-ph",
+        "hep-th"
       ],
       "doi": "",
       "journal": "arXiv",
-      "score": 130,
+      "score": 70,
       "priority": "must-read",
       "area": "core",
       "tags": [
-        "LVK/LISA/引力波观测",
-        "QNM/黑洞扰动",
-        "gr-qc 相关方向"
+        "致密双星建模"
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "gravitational-wave",
-        "gravitational wave",
-        "echoes",
-        "inflation"
+        "post-minkowskian",
+        "post-newtonian",
+        "self-force"
       ],
       "analysis": {
-        "zh_summary": "How much can gravitational waves reveal about the expansion history of the inflationary Universe?",
-        "why_relevant": "匹配关注项：LVK/LISA/引力波观测、QNM/黑洞扰动、gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "gravitational-wave, gravitational wave, echoes, inflation",
+        "zh_summary": "In Einstein gravity, the gravitational field itself gravitates.",
+        "why_relevant": "匹配关注项：致密双星建模。 这是 gr-qc 每日新增或更新条目。",
+        "method_or_signal": "post-minkowskian, post-newtonian, self-force",
         "suggested_action": "优先精读，并检查方法、近似和可复现材料。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40252v1",
-      "title": "A New Detection Statistic for EMRI searches",
+      "uid": "arxiv:2612.41190v1",
+      "title": "A Gauge Theory Correspondence for the Perturbed Universe",
       "authors": [
-        "Curt Cutler",
-        "María José Bustamante-Rosell"
+        "Yu-Cheng Wang",
+        "Jing-Rui Zhang",
+        "Tucker Manton",
+        "Yun-Long Zhang"
       ],
-      "abstract": "The LISA gravitational-wave mission, currently planned to launch in 2035, should detect several types of sources, including the inspirals of stellar-mass compact objects into massive black holes in galactic nuclei. These \"extreme-mass-ratio inspirals\", or EMRIs, should be observable out to redshift $z \\sim 1$. Developing a sensitive search algorithm for EMRIs is currently the \"tallest pole\" in building the LISA data analysis pipeline, because i) the expected signals will be weak, and ii) the signals are long lasting and the parameter space to be searched is correspondingly vast. An EMRI signal is a sum of harmonics, each of which appears as a chirp in the data. For a large fraction of EMRIs, we expect that one or a few chirping harmonics will dominate the signal-to-noise. Here we introduce a novel detection statistic for chirp signals and show that it is far more sensitive than \"optimal matched filtering\" at points in parameter space where the overlap between waveform template and embedded signal is only modest. We motivate the statistic (which we denote $H$), define it, describe an efficient way to calculate it, estimate its sensitivity, and demonstrate it numerically on a simplified version of EMRI signals. In these simplified experiments, a search using $H$ can localize sources at distances approximately 1.5 and 1.67 times those reached by a matched-filter search at matched observed localization fractions, in our baseline search box and in a box ten times wider in each of the five parameters, respectively. While our principal application is EMRI searches, the basic method is quite general; i.e., we believe it could be useful for other types of searches.",
-      "url": "https://arxiv.org/abs/2612.40252v1",
-      "source": "arXiv gr-qc",
+      "abstract": "We propose a gauge theory description of a spatially flat Friedmann-Lemaître-Robertson-Walker (FLRW) universe at any finite order in cosmological perturbation theory. In the homogeneous limit, two Abelian gauge fields in Minkowski spacetime determine the scale factor through an electromagnetic invariant. Two conserved charges fix the abundances of pressureless matter and radiation, respectively. To describe local anisotropy, we introduce a medium whose direction-dependent electromagnetic response determines the local light cone. The transverse, traceless part of the difference between the gauge potentials encodes the momentum conjugate to the spatial strain. For our choice of constitutive law and universal metric coupling, the reduced actions of the medium and the FLRW universe agree before perturbative expansion. Their nonlinear dynamics therefore agree order by order as long as the gauge remains regular and the fluids remain smooth. Hubble damping corresponds to the time-dependent electromagnetic response of the medium. The background charges also determine the weights of the fluid stresses that source scalar-induced gravitational waves. Even when the initial gravitational potential and total momentum perturbation vanish, fluid flows with compensating momenta can excite tensor modes. For two tensor waves of equal wave number propagating along orthogonal directions, we recover the polarization dependence predicted by Einstein gravity.",
+      "url": "https://arxiv.org/abs/2612.41190v1",
+      "source": "arXiv GW/compact related, arXiv gr-qc",
       "source_kind": "arxiv_core",
-      "published": "2026-12-24T11:44:37+08:00",
-      "updated": "2026-12-24T11:44:37+08:00",
+      "published": "2026-12-25T00:07:59+08:00",
+      "updated": "2026-12-25T00:07:59+08:00",
       "categories": [
-        "gr-qc"
+        "gr-qc",
+        "hep-ph",
+        "hep-th"
       ],
       "doi": "",
       "journal": "arXiv",
-      "score": 92,
+      "score": 60,
       "priority": "must-read",
       "area": "core",
       "tags": [
-        "致密双星建模",
         "LVK/LISA/引力波观测"
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "inspiral",
-        "LISA",
-        "gravitational-wave"
-      ],
-      "analysis": {
-        "zh_summary": "The LISA gravitational-wave mission, currently planned to launch in 2035, should detect several types of sources, including the inspirals of stellar-mass compact objects into massive black holes in galactic nuclei.",
-        "why_relevant": "匹配关注项：致密双星建模、LVK/LISA/引力波观测。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "inspiral, LISA, gravitational-wave",
-        "suggested_action": "优先精读，并检查方法、近似和可复现材料。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39814v1",
-      "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
-      "authors": [
-        "Julius Gassert",
-        "A. J. Amsellem",
-        "I. Magaña Hernandez",
-        "A. Palmese",
-        "B. Poczos"
-      ],
-      "abstract": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches. Combining Uniform Manifold Approximation and Projection (UMAP) with a clustering algorithm and optimizing the hyperparameters, we find a stable low-dimensional representation of 259 BBH mergers in GWTC-5.0. Two major groups peak at chirp mass $\\mathcal{M}_mathrm{chirp}\\simeq 8\\ \\mathrm{M}_\\odot$ and $\\simeq 30 \\ \\mathrm{M}_\\odot$. In addition, we find an intermediate-mass group at $\\mathcal{M}_mathrm{chirp} \\simeq 15 \\ \\mathrm{M}_\\odot$ with a broad mass ration distribution (consistent with predictions from stable mass transfer and chemically homogeneous evolution) and a very low-mass group at $\\mathcal{M}_mathrm{chirp}\\simeq 6 \\ \\mathrm{M}_\\odot$ (compatible with partial-fallback isolated binaries). We identify three outliers, GW231123\\_135430, GW241011\\_233834 and GW241110\\_124123, separated by their masses or effective inspiral spins. Posterior samples from the low-mass group show a stronger anti-correlation between mass ratio and effective spin $χ_\\mathrm{eff}$ than higher-mass groups. Hierarchical Bayesian inference instead prefers a positive correlation at low masses and an anti-correlation at high masses, which largely cancel in a global fit. The change from the GWTC-3 anti-correlation reflects both the new data and the more flexible mass model. The $χ_\\mathrm{eff}$ distribution broadens toward unequal masses at low and high chirp masses, but narrows at intermediate chirp masses. The UMAP-groups may track a shift from isolated field binary evolution to dynamical formation channels. We demonstrate that UMAP, combined with clustering and hyperparameter optimization, can robustly identify features in the BBH population.",
-      "url": "https://arxiv.org/abs/2612.39814v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T21:20:12+08:00",
-      "updated": "2026-12-24T21:20:12+08:00",
-      "categories": [
-        "astro-ph.HE",
-        "astro-ph.GA"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 88,
-      "priority": "must-read",
-      "area": "core",
-      "tags": [
-        "致密双星建模",
-        "LVK/LISA/引力波观测"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "binary black hole",
-        "inspiral",
-        "merger",
-        "LIGO",
-        "Virgo",
-        "KAGRA",
         "gravitational wave"
       ],
       "analysis": {
-        "zh_summary": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches.",
-        "why_relevant": "匹配关注项：致密双星建模、LVK/LISA/引力波观测。",
-        "method_or_signal": "binary black hole, inspiral, merger, LIGO, Virgo, KAGRA",
+        "zh_summary": "We propose a gauge theory description of a spatially flat Friedmann-Lemaître-Robertson-Walker (FLRW) universe at any finite order in cosmological perturbation theory.",
+        "why_relevant": "匹配关注项：LVK/LISA/引力波观测。 这是 gr-qc 每日新增或更新条目。",
+        "method_or_signal": "gravitational wave",
         "suggested_action": "优先精读，并检查方法、近似和可复现材料。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.39912v1",
-      "title": "A relative Smarr identity for asymptotically locally anti-de Sitter spacetimes",
+      "uid": "arxiv:2612.41343v1",
+      "title": "Late-time asymptotics for cold extremal Reissner--Nordström--de Sitter",
       "authors": [
-        "Piotr T. Chruściel"
+        "Allen Juntao Fang",
+        "Marios Antonios Apetroaie"
       ],
-      "abstract": "We derive a relative Smarr identity for vacuum Einstein metrics with a common conformal boundary metric and a Killing symmetry. The identity applies to general conformal boundary geometries, requires no preferred stationary frame, and allows for degenerate Killing horizons. For a nondegenerate horizon the relative volume determines the relative free energy divided by temperature as a normalisation-independent ratio, hence a relative geometric invariant; along families with fixed generator, cosmological constant and boundary data, its derivatives determine the entropy and heat capacity. For static configurations admitting smooth Euclidean sections, we show that the relative volume determines the difference of the renormalised Euclidean gravitational actions.",
-      "url": "https://arxiv.org/abs/2612.39912v1",
-      "source": "arXiv GW/compact related, arXiv gr-qc",
+      "abstract": "We describe the polynomially decaying in time asymptotic tails for solutions to the conformal wave equation on the cold extremal Reissner--Nordström--de Sitter black hole spacetime, which admits a degenerate event horizon $\\mathcal{H}$, and a non-degenerate cosmological horizon $\\overline{\\mathcal{H}}$. We obtain the sharp decay profiles in terms of the black hole parameters along $r$-constant hypersurfaces, $r\\geq r_{\\mathcal{H}}$, including the event horizon. We subsequently show that higher-order transversal, translation-invariant derivatives grow polynomially in time along the event horizon $\\mathcal{H}.$ We first derive energy estimates for appropriately renormalized quantities using a stationary solution analogous to [Gaj23b] in order to derive suitably horizon-weighted low-frequency resolvent estimates. Then, we use a partial expansion for the resolvent near the zero frequency, following [Hin22], to capture the precise late-time tail of the solution.",
+      "url": "https://arxiv.org/abs/2612.41343v1",
+      "source": "arXiv gr-qc",
       "source_kind": "arxiv_core",
-      "published": "2026-12-24T03:59:38+08:00",
-      "updated": "2026-12-24T03:59:38+08:00",
+      "published": "2026-12-25T02:00:43+08:00",
+      "updated": "2026-12-25T02:00:43+08:00",
       "categories": [
         "gr-qc",
-        "hep-th",
-        "math.DG"
+        "math-ph",
+        "math.AP"
       ],
       "doi": "",
       "journal": "arXiv",
@@ -243,7 +198,7 @@
         "de Sitter"
       ],
       "analysis": {
-        "zh_summary": "We derive a relative Smarr identity for vacuum Einstein metrics with a common conformal boundary metric and a Killing symmetry.",
+        "zh_summary": "We describe the polynomially decaying in time asymptotic tails for solutions to the conformal wave equation on the cold extremal Reissner--Nordström--de Sitter black hole spacetime, which admits a degenerate event horizon $\\mathcal{H}$, and a non-degenerate cosmological horizon $\\overline{\\mathcal{H}}$.",
         "why_relevant": "匹配关注项：gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
         "method_or_signal": "de Sitter",
         "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
@@ -251,177 +206,24 @@
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40178v1",
-      "title": "On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra",
+      "uid": "arxiv:2612.41312v1",
+      "title": "Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity",
       "authors": [
-        "Robin Y. Wen",
-        "Aidan Chatwin-Davies",
-        "Achim Kempf"
+        "Justin F. Vázquez-Poritz"
       ],
-      "abstract": "We assess the constraints that data from observations of the Cosmic Microwave Background may place on the energy scale of a quantum gravity-motivated covariant natural ultraviolet (UV) cutoff. The UV cutoff is in the form of a covariant bandlimit for fields, restricting the fields' information density in spacetime. Maintaining covariance is technically involved but ensures that the predicted correction due to UV physics is free of artifacts due to a breaking of local Lorentz invariance. Maintaining covariance furthermore results in a more favorable scaling of the overall size of the correction with the ratio of the UV cutoff and Hubble scales. Our main finding is a surprisingly large effective robustness of primordial observables to the UV cutoff, even as the cutoff is allowed to approach---and even fall below---the Hubble scale. We identify the source of this robustness and find mechanisms through which this robustness may weaken and thereby open the door to potentially testable new insights about the interplay of inflation and quantum gravity.",
-      "url": "https://arxiv.org/abs/2612.40178v1",
+      "abstract": "We construct an accelerating, rotating eight-charge dyonic AdS black hole solution in four-dimensional gauged STU supergravity. The acceleration and NUT parameters can be chosen such that there are neither conical singularities nor Misner strings, leaving black holes with eight independent charges that are regular on and outside the horizon, as opposed to at most seven without acceleration. For pairwise-equal charges, we find a relatively simple solution that reduces to dyonic Kerr-NUT-AdS black holes for vanishing acceleration, charged C-metrics for vanishing rotation, and the Plebański-Demiański family for vanishing scalar fields. Its supersymmetric limit includes previously-conjectured black holes with spindle horizons, as well as generalizations of superstars with rotation, acceleration and NUT charge. We also find a NUT-like sector, which reduces to dyonic Taub-NUT-AdS black holes for vanishing acceleration and has no counterpart in the Plebański-Demiański family.",
+      "url": "https://arxiv.org/abs/2612.41312v1",
       "source": "arXiv GW/compact related, arXiv gr-qc",
       "source_kind": "arxiv_core",
-      "published": "2026-12-24T10:06:15+08:00",
-      "updated": "2026-12-24T10:06:15+08:00",
-      "categories": [
-        "astro-ph.CO",
-        "gr-qc",
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 53,
-      "priority": "recommended",
-      "area": "core",
-      "tags": [
-        "gr-qc 相关方向"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "inflation",
-        "quantum gravity"
-      ],
-      "analysis": {
-        "zh_summary": "We assess the constraints that data from observations of the Cosmic Microwave Background may place on the energy scale of a quantum gravity-motivated covariant natural ultraviolet (UV) cutoff.",
-        "why_relevant": "匹配关注项：gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "inflation, quantum gravity",
-        "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39788v1",
-      "title": "Universal Dilaton Dynamics in Near-horizon Extremal Rotating Black Holes",
-      "authors": [
-        "James T. Liu",
-        "Leopoldo A. Pando Zayas",
-        "Jingchao Zhang"
-      ],
-      "abstract": "We identify Jackiw-Teitelboim (JT) dilaton dynamics directly in four dimensions in the near-horizon geometry of extremal rotating black holes in asymptotically AdS spacetimes. Using perturbation theory, we show that a scalar mode $χ$ satisfies the JT dilaton equation $\\nabla_a\\nabla_bχ- g^{(2)}_{ab}\\Box_2χ+ g^{(2)}_{ab}χ= 0$. We use the systematic gauge-invariant Teukolsky-Hertz formalism and compare the results to previous ansatz-based approaches when available. We generalize both approaches to near-horizon extremal Kerr-Newman-AdS black holes. In the Kerr-Newman case, identifying the JT equation through the Teukolsky-Hertz formalism relies on the existence of a Hertz reconstruction for the coupled Einstein-Maxwell system. We also show that a direct four-dimensional analysis captures the generic backreaction of the dilaton perturbation on the two-dimensional metric via coefficients determined by the higher-dimensional background. While the JT equation is universal, the embedding of its fields and their couplings into the complete higher-dimensional theory contains information that depends on the parameters of the four-dimensional solution.",
-      "url": "https://arxiv.org/abs/2612.39788v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T03:00:01+08:00",
-      "updated": "2026-12-24T03:00:01+08:00",
-      "categories": [
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 53,
-      "priority": "recommended",
-      "area": "core",
-      "tags": [
-        "QNM/黑洞扰动",
-        "gr-qc 相关方向"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "Teukolsky",
-        "AdS"
-      ],
-      "analysis": {
-        "zh_summary": "We identify Jackiw-Teitelboim (JT) dilaton dynamics directly in four dimensions in the near-horizon geometry of extremal rotating black holes in asymptotically AdS spacetimes.",
-        "why_relevant": "匹配关注项：QNM/黑洞扰动、gr-qc 相关方向。",
-        "method_or_signal": "Teukolsky, AdS",
-        "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39440v1",
-      "title": "Holographic c-theorem for the 3d vector-tensor Einstein-Gauss-Bonnet theory",
-      "authors": [
-        "Hikmet Özşahin"
-      ],
-      "abstract": "We show that the three-dimensional Einstein-Gauss-Bonnet theory obtained by regularizing the Gauss-Bonnet invariant within Weyl geometry, a vector-tensor theory of the generalized Proca class, admits a holographic c-theorem for arbitrary values of the coupling. In the minisuperspace of domain wall solutions the equation of the Weyl vector is algebraic and a perfect square, which locks the vector to the gradient of the warp factor along any flow driven by matter obeying the null energy condition and allows the condition to be integrated into a monotonic c-function. The resulting central charge is linear in the coupling and matches the coefficient of the logarithmic divergence of the Euclidean on-shell action on the sphere, which we compute exactly. On gradient configurations the Weyl-regularized invariant is minus the conformally regularized one, so that the c-function is that of the scalar-tensor theory with the sign of the coupling reversed, with the shift-symmetry current of the scalar set to zero by the vector equation rather than by regularity. We extend the result to the theory containing both invariants, where the domain wall sector splits into four branches with effective couplings $0$, $-α$, $β$ and $β-α$, and the choice $α=β$ that produces regular black holes is indistinguishable from general relativity. Relaxing the boost, we find that the AdS$_3$ vacuum is dressed by a one-parameter family of Weyl vectors of constant norm, the vacuum image of the global symmetry responsible for the hair of the black holes, and that neither the boost-breaking nor the null members of this family can support a flow: the hair is invisible to the c-theorem.",
-      "url": "https://arxiv.org/abs/2612.39440v1",
-      "source": "arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T00:17:09+08:00",
-      "updated": "2026-12-24T00:17:09+08:00",
-      "categories": [
-        "hep-th",
-        "gr-qc"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 53,
-      "priority": "recommended",
-      "area": "core",
-      "tags": [
-        "gr-qc 相关方向"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "general relativity",
-        "AdS"
-      ],
-      "analysis": {
-        "zh_summary": "We show that the three-dimensional Einstein-Gauss-Bonnet theory obtained by regularizing the Gauss-Bonnet invariant within Weyl geometry, a vector-tensor theory of the generalized Proca class, admits a holographic c-theorem for arbitrary values of the coupling.",
-        "why_relevant": "匹配关注项：gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "general relativity, AdS",
-        "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.40185v1",
-      "title": "Why is the Unruh temperature both local and exact for uniform acceleration? Vacuum and motion in a non-uniformly accelerated detector",
-      "authors": [
-        "Tomohiro Matsuda"
-      ],
-      "abstract": "For an Unruh--DeWitt detector accelerated uniformly for all time, $a/2π$ appears in the decay rate of the response, the temperature assigned to each instant and the Planck factor. We show that these come apart when the acceleration is not uniform. For a detector coupled to one chiral sector of a massless field in $1+1$ dimensions, we first continue the correlation of the field along the detector's worldline into complex proper time. The decay rate is then given by the first obstruction met there. For a long burst of acceleration this obstruction comes from the vacuum, the source of the Unruh temperature. For a short burst, a singularity of the acceleration gives a tail unrelated to the Unruh temperature. In addition, we examine two Stokes phenomena, in time and in energy. For a burst, the Stokes phenomenon in time has two kinds of Stokes lines, one from the singularity of the motion and the other from a double turning point. These Stokes lines compete to explain whether the vacuum or the motion excites the detector. For uniform acceleration the Stokes phenomenon in energy completes the Planck factor. Uniform acceleration is the one case in which the motion coincides with its osculating hyperbola for all time, supplies no singularity of the motion, and gives the full Planck factor: this, not the horizon, is why $a/2π$ appears three times",
-      "url": "https://arxiv.org/abs/2612.40185v1",
-      "source": "arXiv GW/compact related, arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T10:18:21+08:00",
-      "updated": "2026-12-24T10:18:21+08:00",
+      "published": "2026-12-25T01:40:24+08:00",
+      "updated": "2026-12-25T01:40:24+08:00",
       "categories": [
         "gr-qc",
         "hep-th"
       ],
       "doi": "",
       "journal": "arXiv",
-      "score": 51,
-      "priority": "recommended",
-      "area": "core",
-      "tags": [
-        "gr-qc 相关方向"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "singularity"
-      ],
-      "analysis": {
-        "zh_summary": "For an Unruh--DeWitt detector accelerated uniformly for all time, $a/2π$ appears in the decay rate of the response, the temperature assigned to each instant and the Planck factor.",
-        "why_relevant": "匹配关注项：gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "singularity",
-        "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39987v1",
-      "title": "Spinning Carrollian Correlators",
-      "authors": [
-        "Junxi Ma",
-        "Romain Ruzziconi"
-      ],
-      "abstract": "We study the Carrollian limit of spinning conformal primary representations and their correlators in CFT$_3$. We classify the spinning conformal Carrollian primary multiplets that arise in this limit depending on the relative scalings of their components and determine the form of their two- and three-point functions. We find electric and magnetic branches, as well as a decoupling between temporal and purely transverse components. Applying this analysis to spinning holographic correlators in AdS$_4$/CFT$_3$, we recover Carrollian amplitudes for massless spinning particles, namely their flat-space scattering amplitudes expressed in position space at null infinity. Taking the flat-space limit of the Witten diagrams directly in position space reproduces these amplitudes, providing a strong consistency check of the correspondence between the bulk and boundary limits. Our analysis also clarifies how the transverse components of a conformal Carrollian primary multiplet at $\\mathscr{I}$ encode the two helicities of a massless bulk field, and how flat-space propagators enter both the computation of Carrollian amplitudes and the Kirchhoff-d'Adhémar formula for holographic bulk reconstruction.",
-      "url": "https://arxiv.org/abs/2612.39987v1",
-      "source": "arXiv GW/compact related, arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T05:21:15+08:00",
-      "updated": "2026-12-24T05:21:15+08:00",
-      "categories": [
-        "gr-qc",
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 51,
+      "score": 56,
       "priority": "recommended",
       "area": "core",
       "tags": [
@@ -432,7 +234,7 @@
         "AdS"
       ],
       "analysis": {
-        "zh_summary": "We study the Carrollian limit of spinning conformal primary representations and their correlators in CFT$_3$.",
+        "zh_summary": "We construct an accelerating, rotating eight-charge dyonic AdS black hole solution in four-dimensional gauged STU supergravity.",
         "why_relevant": "匹配关注项：gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
         "method_or_signal": "AdS",
         "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
@@ -440,131 +242,17 @@
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.39886v1",
-      "title": "Ising spins on a Euclidean wormhole",
+      "uid": "arxiv:2612.41452v1",
+      "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
       "authors": [
-        "Samreen Zaman",
-        "Mustafa Saeed",
-        "Babar Qureshi"
+        "Stefan Đorđ ević"
       ],
-      "abstract": "Wormholes attract interest due to their potential for providing shortcuts between causally disconnected spacetime regions; their conjectured mediation of entanglement; the likelihood that they have observable signatures; their holographic relationship with condensed matter systems; and the utility of Euclidean wormholes in quantum gravity. Within this general context, our motivation is to study how a Euclidean wormhole affects quantum matter and connects quantum matter degrees of freedom. We do so by constructing an Ising-like model on a Euclidean wormhole geometry and studying how varying the wormhole's size---characterized by its throat radius $b$---affects the model and the correlation between a pair of spins that are equidistant from the wormhole's center. We find that increasing $b$ causes the Ising-like model to undergo a second-order phase transition from disorder to order and strengthens the correlation between the aforementioned spin pairs; that nearby spins require a larger wormhole to be strongly correlated; and that what causes these behaviors is Euclidean gravity. Therefore, our study adds to existing literature on the gravitational influence of Euclidean wormholes on quantum matter and motivates reconsidering the role of temperature in causing phase transitions and correlations.",
-      "url": "https://arxiv.org/abs/2612.39886v1",
+      "abstract": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches, one containing the static two-dimensional BTZ black hole family and the other admitting nonstatic solutions. We then couple conformal matter and include Polyakov-Liouville one-loop effects, which render the semiclassical dynamics tractable by employing the perturbative treatment in Planck's constant. Within this framework, we construct both an eternal black hole solution and a quantum-corrected model of gravitational collapse leading to an evaporating black hole. We analyze the resulting Hawking flux through a transparent AdS boundary and discuss the late-time behavior of the geometry and radiation, with emphasis on the possible end-state after evaporation. Under the endpoint continuation prescription, the evaporating solution matches a static quantum-corrected AdS$_2$ vacuum and satisfies the endpoint energy balance through first order. There is no thunderpop at that order for the massless initial state.",
+      "url": "https://arxiv.org/abs/2612.41452v1",
       "source": "arXiv GW/compact related, arXiv gr-qc",
       "source_kind": "arxiv_core",
-      "published": "2026-12-24T03:37:09+08:00",
-      "updated": "2026-12-24T03:37:09+08:00",
-      "categories": [
-        "cond-mat.stat-mech",
-        "gr-qc",
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 51,
-      "priority": "recommended",
-      "area": "core",
-      "tags": [
-        "gr-qc 相关方向"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "quantum gravity"
-      ],
-      "analysis": {
-        "zh_summary": "Wormholes attract interest due to their potential for providing shortcuts between causally disconnected spacetime regions; their conjectured mediation of entanglement; the likelihood that they have observable signatures; their holographic relationship with condensed matter systems; and the utility of Euclidean wormholes in quantum gravity.",
-        "why_relevant": "匹配关注项：gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "quantum gravity",
-        "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39851v1",
-      "title": "Effect of anisotropy on the evolution of Yang-Mills fields in expanding spacetime",
-      "authors": [
-        "Narasimha Gosala"
-      ],
-      "abstract": "Weakly anisotropic expansion can generate anisotropic stress in an initially isotropic Yang--Mills condensate while leaving its radiation-like dilution nearly unchanged. We study this response for a homogeneous classical $SU(2)$ field on prescribed FLRW and Bianchi I backgrounds. In spatially flat FLRW spacetime, a single exact solution in conformal time describes the isotropic condensate during the de Sitter, radiation-dominated, and matter-dominated eras. Its energy density scales as $a^{-4}$, allowing bounds on extra radiation from Big Bang nucleosynthesis to constrain the initial energy density of a decoupled condensate. In Bianchi I spacetime, the same initially isotropic field configuration retains equal pressures under shear-free expansion but develops unequal pressures when the directional expansion rates differ. In our radiation-era example, the largest difference between two pressures reaches $4.4\\%$ of the condensate energy density, while the fractional change in $ρ_{\\rm ym}\\bar a^4$, with $\\bar{a}$ the mean scale factor, remains below $1.1\\times10^{-5}$ over the same interval.",
-      "url": "https://arxiv.org/abs/2612.39851v1",
-      "source": "arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T03:13:19+08:00",
-      "updated": "2026-12-24T03:13:19+08:00",
-      "categories": [
-        "gr-qc"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 51,
-      "priority": "recommended",
-      "area": "core",
-      "tags": [
-        "gr-qc 相关方向"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "de Sitter"
-      ],
-      "analysis": {
-        "zh_summary": "Weakly anisotropic expansion can generate anisotropic stress in an initially isotropic Yang--Mills condensate while leaving its radiation-like dilution nearly unchanged.",
-        "why_relevant": "匹配关注项：gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "de Sitter",
-        "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39828v1",
-      "title": "Entanglement on a plate, served by classical gravity",
-      "authors": [
-        "Isaac Layton",
-        "Emanuele Panella"
-      ],
-      "abstract": "It is commonly understood that models of classical gravity cannot generate entanglement if interactions are constructed solely out of spacetime local operators. Here, we present an explicit counterexample, showing that the Diósi-Penrose model can entangle two massive plates with interleaved position branches even in the absence of short-distance regularisation of the mass density operator. This configuration saturates an upper bound on the entanglement negativity rate of any classical gravity theory, generating entanglement at a rate $\\sqrt{2}-1$ times that of unitary quantum gravity. We show that entanglement originates from the non-local noise kernel in the theory, which can be interpreted as an entangling non-local measurement on quantum matter (e.g. using entangled probes), with entanglement \"revealed\" in the unconditional dynamics by feedback of the classical gravitational field. Remarkably, we find that conditioned on the gravitational field, the Diósi-Penrose model generates entanglement at the same rate as unitary quantum gravity. Our results demonstrate that the common understanding of classical gravity models as non-entangling is in tension with theories with fundamentally non-local kernels.",
-      "url": "https://arxiv.org/abs/2612.39828v1",
-      "source": "arXiv GW/compact related, arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T03:07:29+08:00",
-      "updated": "2026-12-24T03:07:29+08:00",
-      "categories": [
-        "gr-qc",
-        "hep-th",
-        "quant-ph"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 51,
-      "priority": "recommended",
-      "area": "core",
-      "tags": [
-        "gr-qc 相关方向"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "quantum gravity"
-      ],
-      "analysis": {
-        "zh_summary": "It is commonly understood that models of classical gravity cannot generate entanglement if interactions are constructed solely out of spacetime local operators.",
-        "why_relevant": "匹配关注项：gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "quantum gravity",
-        "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39745v1",
-      "title": "Gravitational Collapse at the Boundary",
-      "authors": [
-        "David Mateos",
-        "Alexandre Serantes",
-        "Pau Solé-Vilaró"
-      ],
-      "abstract": "Holography has provided valuable insights into the time evolution of strongly coupled gauge theories in fixed spacetimes. Here we extend this framework to dynamical spacetimes and use it to study gravitational collapse. To make the problem tractable, we approximate the boundary stress tensor by that of an ideal fluid, thereby decoupling the four- and five-dimensional gravitational problems. This allows us to solve for the boundary dynamics independently of the bulk and follow the formation of a boundary black hole through gravitational collapse. We then reconstruct the dual bulk geometry using the fluid/gravity correspondence and show that the collapse is holographically encoded in the dynamical formation of a black funnel. Consequently, the area density of the bulk event horizon develops a divergence at the boundary horizon, even when the gradient expansion is parametrically controlled. We compare this divergence with that of entanglement entropy. In contrast, the area density of the bulk apparent horizon correctly reproduces the thermodynamic entropy density of the boundary fluid outside the black hole. Finally, we provide a geometrical explanation for why the formation of black droplets cannot be captured within the regime of validity of our fluid/gravity construction.",
-      "url": "https://arxiv.org/abs/2612.39745v1",
-      "source": "arXiv GW/compact related, arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T02:54:16+08:00",
-      "updated": "2026-12-24T02:54:16+08:00",
+      "published": "2026-12-25T02:59:52+08:00",
+      "updated": "2026-12-25T02:59:52+08:00",
       "categories": [
         "gr-qc",
         "hep-th"
@@ -579,33 +267,32 @@
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "holography"
+        "AdS"
       ],
       "analysis": {
-        "zh_summary": "Holography has provided valuable insights into the time evolution of strongly coupled gauge theories in fixed spacetimes.",
+        "zh_summary": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory.",
         "why_relevant": "匹配关注项：gr-qc 相关方向。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "holography",
+        "method_or_signal": "AdS",
         "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40034v1",
-      "title": "Exothermic inelastic scattering in two-fermion Higgs-portal dark matter",
+      "uid": "arxiv:2612.41196v1",
+      "title": "Exothermic Scalar Dark Matter from $A_4\\times U(1)_D$ Symmetry Breaking",
       "authors": [
-        "Parsa Ghorbani"
+        "An Liu",
+        "Hong-Hao Zhang"
       ],
-      "abstract": "We investigate exothermic inelastic scattering off xenon nuclei in a model of two-component fermionic dark matter. The two nearly degenerate Majorana fermions, $χ_1$ and $χ_2$, couple through an off-diagonal Yukawa interaction to a real scalar singlet that mixes with the Standard Model Higgs boson. We find that this mechanism offers a viable interpretation of the excess associated with the $248\\,\\mathrm{keV}$ recoil candidate reported by LUX-ZEPLIN (LZ). For the parameters in our scan that reproduce the observed relic abundance, $χ_2$ accounts for nearly half of the dark matter today. Despite this sizable population, the predicted photon flux from $χ_2\\toχ_1γγ$ remains below $5\\%$ of the INTEGRAL/SPI limit. We analyze the LZ search and high-energy sideband data jointly using an approximate likelihood. The solutions that pass our test at 90\\% confidence span $χ_1$ masses from $66$ to $926\\,\\mathrm{GeV}$. For these solutions, $p$-wave suppression keeps the dark matter annihilation rate in the Sun well below IceCube's limits for representative final states. The best fit in our scan, at $m_\\text{DM}\\simeq68\\,\\mathrm{GeV}$ and $δ\\simeq780\\,\\mathrm{keV}$, has a higher likelihood than the background-only hypothesis.",
-      "url": "https://arxiv.org/abs/2612.40034v1",
+      "abstract": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry. The vacuum alignment of a single complex scalar triplet generates the dark photon mass and preserves two independent $Z_2$ parities that stabilize two distinct dark matter components. The $A_4$ scalar sector generates a symmetry-protected mass splitting that sets the characteristic recoil energy, while the weakly gauged $U(1)_D$ sector controls the nuclear scattering strength through dark photon kinetic mixing. Higgs portal couplings of order $10^{-3}$ or smaller suppress elastic scattering while retaining appreciable exothermic signals. The thermal relic abundance is mainly determined by $χχ\\to VV$ and $χχ\\to h_2h_2$ in the region of interest, while annihilation into Standard Model particles is strongly suppressed. We combine the relic abundance requirement with ATLAS Higgs measurements, LZ recoil constraints, BaBar dark photon searches and approximate INTEGRAL/SPI limits on the photon signal from $s_j\\to a_j+3γ$. For an assumed high-energy sideband acceptance of 0.96, the largest expected event count $N_C^{\\max}$ in the $225$--$271~\\mathrm{keV}$ window is 0.804 among the scanned points. Those yielding $N_C^{\\max}\\geq0.5$ span dark matter masses $m_χ\\simeq71$--$106~\\mathrm{GeV}$ and mass splittings $δ\\simeq783$--$865~\\mathrm{keV}$.",
+      "url": "https://arxiv.org/abs/2612.41196v1",
       "source": "arXiv GW/compact related",
       "source_kind": "arxiv_related",
-      "published": "2026-12-24T06:10:30+08:00",
-      "updated": "2026-12-24T06:10:30+08:00",
+      "published": "2026-12-25T00:12:32+08:00",
+      "updated": "2026-12-25T00:12:32+08:00",
       "categories": [
         "hep-ph",
-        "astro-ph.HE",
-        "hep-ex",
-        "hep-th"
+        "astro-ph.CO"
       ],
       "doi": "",
       "journal": "arXiv",
@@ -621,7 +308,7 @@
         "dark matter"
       ],
       "analysis": {
-        "zh_summary": "We investigate exothermic inelastic scattering off xenon nuclei in a model of two-component fermionic dark matter.",
+        "zh_summary": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry.",
         "why_relevant": "匹配关注项：gr-qc 相关方向、天文/高能相关。",
         "method_or_signal": "dark matter",
         "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
@@ -629,101 +316,111 @@
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.39898v1",
-      "title": "The Core-Cusp Problem and the Cascading Dark Matter Tower",
+      "uid": "arxiv:2612.41389v1",
+      "title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
       "authors": [
-        "David Fulcher",
-        "Georges Obied",
-        "Cumrun Vafa",
-        "David H. Wu",
-        "Oliver Zier"
+        "Jingtao You",
+        "Linghao Song",
+        "Hong-Jian He",
+        "Xingang Chen",
+        "Yi Wang"
       ],
-      "abstract": "The Dark Dimension scenario unifies the dark sector and predicts that dark matter may consist of a tower of Kaluza-Klein (KK) modes that decay into lighter particles, imparting velocity kicks to the decay products. In this paper, we show that such cascading dark matter can alleviate the core-cusp problem in dwarf galaxies. Since the decay rate of a KK mode of mass $m$ scales as $m^{7/2}$, we find that the present-day dark matter lifetime is $τ_0 = 7t_0/2 \\approx 48\\;{\\rm Gyr}$, where $t_0$ is the age of the Universe. The resulting velocity kicks flatten the inner density profiles of dark matter halos, producing cores in place of the central cusps characteristic of the Navarro-Frenk-White (NFW) profile for stable cold dark matter. Fitting the rotation curves of seven halos from the LITTLE THINGS catalog, we find that these cored profiles provide a substantially better fit than NFW profiles, with an interpolated best-fit $Δχ^2 = -187$ and a present-day kick velocity of $v_{\\rm kick,0} \\approx 55 \\pm 5\\;{\\rm km/s}$. The inferred kick velocity yields a prediction for the radius of the Dark Dimension, $R = (11 \\pm 3\\,μ{\\rm m})\\,β^{2/3}δ^{5/3}$, where $β$ and $δ$ are parameters of order unity. This prediction is consistent with theoretical expectations.",
-      "url": "https://arxiv.org/abs/2612.39898v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T03:46:57+08:00",
-      "updated": "2026-12-24T03:46:57+08:00",
+      "abstract": "Computing the full primordial bispectrum generated by fermion loops at finite chemical potential has been a longstanding challenge. We derive for the first time an analytic representation of the full bispectrum induced by Majorana or Dirac fermion triangle loops with nonzero chemical potential, such as those generated by right-handed neutrinos. We obtain a compact analytic formula for the exact bispectrum whose terms can be evaluated without numerical integration. This formula covers all the momentum-triangles with nonzero sides for arbitrary masses and chemical potentials, including the folded configuration and squeezed limit as special cases. We demonstrate analytically that the bispectrum can be substantially enhanced at comparable momenta relative to the squeezed limit. We further extract the analytic background and the oscillatory Cosmological Collider (CC) signals for the full shape of momentum triangles in large-chemical-potential and small-mass limits. We identify oscillatory CC signals along three directions in the full shape function, which contains substantially richer information than the squeezed limit.",
+      "url": "https://arxiv.org/abs/2612.41389v1",
+      "source": "arXiv GW/compact related, arXiv gr-qc",
+      "source_kind": "arxiv_core",
+      "published": "2026-12-25T02:32:53+08:00",
+      "updated": "2026-12-25T02:32:53+08:00",
       "categories": [
-        "astro-ph.GA",
         "astro-ph.CO",
+        "gr-qc",
         "hep-ph",
         "hep-th"
       ],
       "doi": "",
       "journal": "arXiv",
-      "score": 49,
+      "score": 48,
       "priority": "recommended",
-      "area": "related",
+      "area": "core",
       "tags": [
-        "gr-qc 相关方向",
         "天文/高能相关"
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "dark matter"
+        "neutrino"
       ],
       "analysis": {
-        "zh_summary": "The Dark Dimension scenario unifies the dark sector and predicts that dark matter may consist of a tower of Kaluza-Klein (KK) modes that decay into lighter particles, imparting velocity kicks to the decay products.",
-        "why_relevant": "匹配关注项：gr-qc 相关方向、天文/高能相关。",
-        "method_or_signal": "dark matter",
+        "zh_summary": "Computing the full primordial bispectrum generated by fermion loops at finite chemical potential has been a longstanding challenge.",
+        "why_relevant": "匹配关注项：天文/高能相关。 这是 gr-qc 每日新增或更新条目。",
+        "method_or_signal": "neutrino",
         "suggested_action": "建议扫读摘要和结论，必要时加入阅读列表。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40200v1",
-      "title": "Enhancing LLM Factuality for Structured Data",
+      "uid": "arxiv:2612.41432v1",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
       "authors": [
-        "Kellen Tan Cheng",
-        "Anna Lisa Gentile",
-        "Chad DeLuca"
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
       ],
-      "abstract": "Large language models (LLMs) are typically optimized to process and output high-quality unstructured text, demonstrating remarkable capabilities in a variety of natural language tasks. In many settings, ranging from general knowledge to specialized/proprietary domains, structured data is a key method to inject knowledge into LLMs. Improving the factuality of contemporary LLMs in these scenarios remains an open challenge, given their propensity to hallucinate or generate incorrect responses. In this work, we propose a methodology to enhance the factuality of LLMs when plugging in structured data. Specifically, we design a method for verbalizing structured data in a way that is presented to LLMs in longer context paragraphs, with a strong focus on generating sophisticated adversarial paragraphs that improve the LLM's resilience to hallucination and help detect factual errors in current solutions.",
-      "url": "https://arxiv.org/abs/2612.40200v1",
+      "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+      "url": "https://arxiv.org/abs/2612.41432v1",
       "source": "arXiv AI radar",
       "source_kind": "ai_radar",
-      "published": "2026-12-24T10:33:26+08:00",
-      "updated": "2026-12-24T10:33:26+08:00",
-      "categories": [
-        "cs.CL"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 38,
-      "priority": "ai-news",
-      "area": "ai",
-      "tags": [
-        "AI/知识库/模型架构"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "large language model",
-        "LLM"
-      ],
-      "analysis": {
-        "zh_summary": "Large language models (LLMs) are typically optimized to process and output high-quality unstructured text, demonstrating remarkable capabilities in a variety of natural language tasks.",
-        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "large language model, LLM",
-        "suggested_action": "作为 AI 工具/方法雷达，适合快速判断是否能迁移到论文检索或知识库流程。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.40128v1",
-      "title": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
-      "authors": [
-        "Jongkwan Choi"
-      ],
-      "abstract": "Failures are counted by mode from codes on field reports, and a fine-tuned classifier seldom assigns the codes of rare failure modes. A large language model (LLM) given the code list can name rare codes without training reports, but also places them on many other reports. We propose an agreement rule: a rare code is placed only when it is the highest-ranked rare code within the classifier's top five and an LLM that answers without seeing this ranking names it. We test it with two open-weight LLMs on about 1.5 million cleaned medical device and aircraft service difficulty reports, filed from January 2025 to October 2026 under codes seen in training. The rule places 1.4 to 2.4 times as many rare codes correctly as the classifier, without more false placements, with LLM calls on 0.65% to 3.7% of reports. It finds more rare failure modes in three of four stream-years, with fewer false alarms in all four. For the reports without a rare code, a selection model that chooses among the coders' candidate codes raises accuracy over the classifier by 0.9 to 3.3 points when the LLM answers every report. Rare codes below the classifier's top five are not placed.",
-      "url": "https://arxiv.org/abs/2612.40128v1",
-      "source": "arXiv AI radar",
-      "source_kind": "ai_radar",
-      "published": "2026-12-24T08:56:26+08:00",
-      "updated": "2026-12-24T08:56:26+08:00",
+      "published": "2026-12-25T02:56:31+08:00",
+      "updated": "2026-12-25T02:56:31+08:00",
       "categories": [
         "cs.LG",
+        "cs.AI",
         "cs.CL"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 40,
+      "priority": "ai-news",
+      "area": "ai",
+      "tags": [
+        "AI/知识库/模型架构"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "large language model",
+        "LLM",
+        "transformer"
+      ],
+      "analysis": {
+        "zh_summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text.",
+        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
+        "method_or_signal": "large language model, LLM, transformer",
+        "suggested_action": "作为 AI 工具/方法雷达，适合快速判断是否能迁移到论文检索或知识库流程。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41316v1",
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "authors": [
+        "Hossein Sholehrasa",
+        "Xuan Xu",
+        "Shahzad Raza",
+        "Doina Caragea",
+        "Muhammad Talha Shaukat",
+        "Faiz Anwer",
+        "Majid Jaberi-Douraki"
+      ],
+      "abstract": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-43.5% of core drug-event associations, and 42.4-46.2% of signals had at least one supported contextual component. External support was negligibly correlated with disproportionality strength. Cross-model comparison showed greater consistency in core association assessments than in individual evidence components. These results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation",
+      "url": "https://arxiv.org/abs/2612.41316v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T01:42:26+08:00",
+      "updated": "2026-12-25T01:42:26+08:00",
+      "categories": [
+        "q-bio.QM",
+        "cs.AI"
       ],
       "doi": "",
       "journal": "arXiv",
@@ -736,68 +433,128 @@
       "noise_tags": [],
       "matched_keywords": [
         "large language model",
-        "LLM"
+        "agentic"
       ],
       "analysis": {
-        "zh_summary": "Failures are counted by mode from codes on field reports, and a fine-tuned classifier seldom assigns the codes of rare failure modes.",
+        "zh_summary": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation.",
         "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "large language model, LLM",
+        "method_or_signal": "large language model, agentic",
         "suggested_action": "作为 AI 工具/方法雷达，适合快速判断是否能迁移到论文检索或知识库流程。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "doi:10.1103/ytgc-rqpn",
-      "title": "Protected operators in nonlocal defect conformal field theories from AdS",
+      "uid": "arxiv:2612.41450v1",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "authors": [
-        "Jiaxin Qiao"
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang",
+        "Yiwen Xie",
+        "Zhishang Xiang",
+        "Junwen Miao",
+        "Dingjie Song",
+        "Zining Huang",
+        "Liya Zhu",
+        "Jiarong Liang",
+        "Cong Wei",
+        "Rui-Jie Zhu",
+        "Ruoxi Ning",
+        "Haohang Huang",
+        "Xuan Lu",
+        "Wenlong Deng",
+        "Jingzhe Ding",
+        "Yifu Luo",
+        "Zehao Jin",
+        "Zelin Zhao",
+        "Hao Yu",
+        "Shukai Liu",
+        "Siwei Wu",
+        "Zhiheng Lyu",
+        "Jiajun Shi",
+        "Yu Wang",
+        "Yueyang Wang",
+        "Yuxuan Wu",
+        "Jingyuan Zhang",
+        "Han Zhou",
+        "Penghui Du",
+        "Xingwei Qu",
+        "Haodong Duan",
+        "Ziyang Wu",
+        "Cheng Luo",
+        "Jun Feng",
+        "Yuyu Zhang",
+        "Mohan Zhang",
+        "Xiaoyu Shen",
+        "Yaxin Du",
+        "Chengyi Yang",
+        "Zhiling Yan",
+        "Yuwen Li",
+        "Haotian Luo",
+        "Xian Wu",
+        "Jiajun Wu",
+        "Shaoyong Li",
+        "Yipeng Zhu",
+        "Zhengkang Guo",
+        "Tuney Zheng",
+        "Jian Yang",
+        "Yuhao Wu",
+        "Chenghua Lin",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Ping Nie",
+        "Rui Meng",
+        "Wenhu Chen",
+        "Shen Yan",
+        "Kelsey R. Allen"
       ],
-      "abstract": "",
-      "url": "https://doi.org/10.1103/ytgc-rqpn",
-      "source": "Physical Review Letters Crossref",
-      "source_kind": "journal_physics",
-      "published": "2026-12-24T08:00:00+08:00",
-      "updated": "2026-12-24T08:00:00+08:00",
-      "categories": [],
-      "doi": "10.1103/ytgc-rqpn",
-      "journal": "Physical Review Letters",
-      "score": 38,
-      "priority": "related",
-      "area": "related",
+      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T02:59:37+08:00",
+      "updated": "2026-12-25T02:59:37+08:00",
+      "categories": [
+        "cs.CL"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 36,
+      "priority": "ai-news",
+      "area": "ai",
       "tags": [
-        "gr-qc 相关方向"
+        "AI/知识库/模型架构"
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "AdS"
+        "AI agent"
       ],
       "analysis": {
-        "zh_summary": "该条目暂未提供摘要，建议从标题、来源和 DOI 链接判断是否需要进一步阅读。",
-        "why_relevant": "匹配关注项：gr-qc 相关方向。",
-        "method_or_signal": "AdS",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+        "zh_summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
+        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
+        "method_or_signal": "AI agent",
+        "suggested_action": "作为 AI 工具/方法雷达，适合快速判断是否能迁移到论文检索或知识库流程。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40275v1",
-      "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
+      "uid": "arxiv:2612.41429v1",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
       "authors": [
-        "Huanran Chen",
-        "Kaiyue Wen",
-        "Haodong Wen",
-        "Ke Shen",
-        "Kaifeng Lyu",
-        "Jun Zhu"
+        "Wanqiong Deng",
+        "Zixiang Xu",
+        "Yue Zhao"
       ],
-      "abstract": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. These failures motivate us to investigate the limits of quadratic intuition in large-step optimization. We identify four striking phenomena: (i) the learning rate multiplied by the maximal Hessian eigenvalue can remain far above the classical stability threshold of 2, while its directional counterpart continues to oscillate around 2; (ii) projecting out the leading Hessian eigenvector to suppress oscillations either triggers severe loss spikes or fails to accelerate optimization; (iii) moving along the leading Hessian eigenvector achieves surprisingly little loss reduction; and (iv) model merging fails to replace learning rate decay despite its superior asymptotic convergence rate on noisy quadratic models. To understand these phenomena, we turn to one of the simplest nonquadratic models, logistic regression with only two training examples. We prove that gradient descent can sustain arbitrarily large supercritical sharpness over any prescribed horizon while more than halving the loss. The key insight is that while sharpness remains high, the samples dominating the local curvature change at every step, inducing dramatic Hessian rotation. We further discover a strong dependence of Hessian rotation on the learning rate in LLM pretraining. Under full-batch gradient descent, the sharpest Hessian eigendirection remains nearly fixed at small learning rates but rotates by up to $79.2^\\circ$ per step at large learning rates. We conjecture that rapid Hessian rotation at large learning rates poses a fundamental challenge to developing second-order optimizers that outperform large-step first-order methods.",
-      "url": "https://arxiv.org/abs/2612.40275v1",
+      "abstract": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions.",
+      "url": "https://arxiv.org/abs/2612.41429v1",
       "source": "arXiv AI radar",
       "source_kind": "ai_radar",
-      "published": "2026-12-24T12:09:08+08:00",
-      "updated": "2026-12-24T12:09:08+08:00",
+      "published": "2026-12-25T02:55:20+08:00",
+      "updated": "2026-12-25T02:55:20+08:00",
       "categories": [
-        "cs.LG"
+        "cs.CL"
       ],
       "doi": "",
       "journal": "arXiv",
@@ -812,7 +569,7 @@
         "LLM"
       ],
       "analysis": {
-        "zh_summary": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms.",
+        "zh_summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly.",
         "why_relevant": "匹配关注项：AI/知识库/模型架构。",
         "method_or_signal": "LLM",
         "suggested_action": "作为 AI 工具/方法雷达，适合快速判断是否能迁移到论文检索或知识库流程。"
@@ -820,20 +577,133 @@
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40254v1",
-      "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+      "uid": "arxiv:2612.41415v1",
+      "title": "Conformal reconstructions of scalar-tensor gravity",
       "authors": [
-        "Youhuizi Li",
-        "Jiapeng Zhou",
-        "Yuyu Yin",
-        "Yichen Li"
+        "Luis Guajardo",
+        "Kristiansen Lara",
+        "Francisco Reyes"
       ],
-      "abstract": "Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[τ]$. Through a layer- and component-level diagnostic study on Granite-3.1-3B-A800M-Instruct, we show that after sharing target KV caches, roughly 90% of the remaining acceptance gap comes from numerical expert output error rather than routing mismatch, while severe cross-prompt expert shift (Top-12 Jaccard 0.46) limits static offline mixed-precision allocation. We introduce two calibration-free runtime mechanisms exploiting structure native to MoE self-speculative decoding: (i) VECD-MoE (and its inversion-free orthogonal variant VECD-GS), which uses verified target observations inside each expert's routing cone to maintain an ephemeral dual-linear low-rank compensator over SwiGLU gate_up and down projections with zero permanent extra bits; and (ii) Dynamic Tiered Precision, reallocating equal 4.0-bit budgets across routing ranks or draft steps without calibration. Under lossless verification ($γ=6$), VECD-MoE cuts draft-target KL divergence by 48%-50%, beats out-of-sample static mixed-precision baselines across greedy ($T=0.0$) and stochastic ($T=0.6$) decoding, stacks orthogonally onto ProQuant and Hadamard-Clip (4-bit exceeding uniform 5-bit; 3-bit exceeding uniform 4-bit), and passes held-out blind evaluation (+0.51 to +0.53 $E[τ]$ at $T=0.6$, 13/16 wins). A fused dual-output Triton verify kernel emits BF16 outputs and exact quantization residuals from one weight load at $0.987\\times$ standard BF16 latency ($1.84\\times$ faster than two-pass).",
-      "url": "https://arxiv.org/abs/2612.40254v1",
+      "abstract": "We investigate the reconstruction of scalar-tensor theories from signed combinations of Einstein-Hilbert actions evaluated on conformally related metrics. In arbitrary spacetime dimension $D>2$, we formulate the two-copy reconstruction as a geometric problem in an auxiliary field space endowed with an indefinite metric. We unveil an underlying $\\mathrm{SO}(1,1)$ structure that allows us to classify the admissible self-interaction potentials in the Einstein and conformally coupled Jordan frames. In the latter, we establish a rigidity result that requires the conformal compensators to be affine functions of the scalar field, thereby providing a geometric derivation of the known (super-)renormalizable family of scalar potentials. In three dimensions, extending the composite Chern-Simons construction for scalar-tensor gravity, we recover the thermodynamic properties of a rotating hairy black hole and its associated gravitational soliton. We further establish their modular relation directly at the level of the gauge connections, consistently reproducing the black hole entropy through a Cardy-like formula. Finally, we show how the inclusion of additional Einstein-Hilbert copies relaxes the two-copy rigidity, allowing for the reconstruction of free and massive Klein-Gordon scalar field actions.",
+      "url": "https://arxiv.org/abs/2612.41415v1",
+      "source": "arXiv GW/compact related, arXiv gr-qc",
+      "source_kind": "arxiv_core",
+      "published": "2026-12-25T02:50:07+08:00",
+      "updated": "2026-12-25T02:50:07+08:00",
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 36,
+      "priority": "related",
+      "area": "core",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "We investigate the reconstruction of scalar-tensor theories from signed combinations of Einstein-Hilbert actions evaluated on conformally related metrics.",
+        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
+        "method_or_signal": "arXiv GW/compact related, arXiv gr-qc",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41397v1",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "authors": [
+        "Muchan Deng",
+        "Xiaoyu Zhang",
+        "Shuai Wang",
+        "Chao Shen"
+      ],
+      "abstract": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together in a single task. To study this attack surface systematically, we specify the threat model and build CrossCraft, an automated red-teaming framework. CrossCraft decomposes a target violation into complementary parts and embeds them in existing components from two different carriers. It further maintains a generation memory that accumulates validation feedback to guide later attempts. Across all three carrier pairings, the attacks constructed by CrossCraft succeed in 50.8% of the runs on a held-out model, both components of every pair evade the state-of-the-art detectors for their carriers, and the completion rate of the modified components on their original tasks drops by only 2.8% in absolute terms. We therefore call on the community to recognize this emerging attack surface and develop defenses against harmful interactions across carriers.",
+      "url": "https://arxiv.org/abs/2612.41397v1",
       "source": "arXiv AI radar",
       "source_kind": "ai_radar",
-      "published": "2026-12-24T11:45:17+08:00",
-      "updated": "2026-12-24T11:45:17+08:00",
+      "published": "2026-12-25T02:37:23+08:00",
+      "updated": "2026-12-25T02:37:23+08:00",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 36,
+      "priority": "ai-news",
+      "area": "ai",
+      "tags": [
+        "AI/知识库/模型架构"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "LLM"
+      ],
+      "analysis": {
+        "zh_summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools.",
+        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
+        "method_or_signal": "LLM",
+        "suggested_action": "作为 AI 工具/方法雷达，适合快速判断是否能迁移到论文检索或知识库流程。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41294v1",
+      "title": "A Sharp Threshold for Extremal Characteristic Gluing",
+      "authors": [
+        "Junwoo Lee"
+      ],
+      "abstract": "Characteristic gluing to extremal Reissner-Nordström black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. In this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system. We prove that characteristic gluing from a prescribed sphere in the Schwarzschild exterior to the horizon of an extremal Reissner-Nordström black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)M^2>1/4 \\), where \\( M \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. This threshold agrees with the bound conjectured by Hod and Piran for dynamical formation of extremal black holes and coincides with the condition for violation of the Breitenlohner-Freedman bound in the near-horizon geometry of extremal Reissner-Nordström.",
+      "url": "https://arxiv.org/abs/2612.41294v1",
+      "source": "arXiv gr-qc",
+      "source_kind": "arxiv_core",
+      "published": "2026-12-25T01:29:09+08:00",
+      "updated": "2026-12-25T01:29:09+08:00",
+      "categories": [
+        "gr-qc",
+        "math-ph",
+        "math.AP"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 36,
+      "priority": "related",
+      "area": "core",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Characteristic gluing to extremal Reissner-Nordström black holes has been an active area of research, particularly in connection with the third law of black hole mechanics.",
+        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
+        "method_or_signal": "arXiv gr-qc",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41292v1",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "authors": [
+        "Suyang Xi",
+        "Songtao Hu",
+        "Shansong Wang",
+        "Mojtaba Safari",
+        "Mingzhe Hu",
+        "Qiyi Xie",
+        "Chenxi Yang",
+        "Luke del Balzo",
+        "Zhaolin Chen",
+        "Xiaofeng Yang"
+      ],
+      "abstract": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone.",
+      "url": "https://arxiv.org/abs/2612.41292v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T01:27:04+08:00",
+      "updated": "2026-12-25T01:27:04+08:00",
       "categories": [
         "cs.AI"
       ],
@@ -847,414 +717,309 @@
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "MoE"
+        "AI agent"
       ],
       "analysis": {
-        "zh_summary": "Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[τ]$.",
+        "zh_summary": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites.",
         "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "MoE",
+        "method_or_signal": "AI agent",
         "suggested_action": "作为 AI 工具/方法雷达，适合快速判断是否能迁移到论文检索或知识库流程。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40216v1",
-      "title": "Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers",
+      "uid": "arxiv:2612.41285v1",
+      "title": "Summation-by-Parts Scheme for a Conservation Law: Tests on Spherical and Static Backgrounds",
       "authors": [
-        "Wenqi Zeng",
-        "Haotian Ma",
-        "YuAng Chen"
+        "Shalabh Gautam",
+        "Anuraag Reddy"
       ],
-      "abstract": "Sparse attention accelerates video diffusion by computing selected blocks exactly and approximating the rest. The same fraction of exact blocks can produce very different errors across heads and across generation requests. We introduce \\textbf{Astra-Attn} (Adaptive Sparsity Through Routing and Allocation), a training-free method that uses the final dense warm-up step to estimate how each head's projected error changes with its allocation of exact blocks. Astra-Attn allocates a budget using these measurements and ranks blocks within each query row by pooled attention mass and key variation along the query direction. The allocation is fitted on the current request without an offline head table. At matched reference sparsities near 85\\,\\%, Astra-Attn improves PSNR to the dense output by 0.30--2.48\\,dB over Sol-Attn across Wan2.1-14B, HunyuanVideo-13B and LTX-2.3-22B. It also yields the lowest LPIPS among the evaluated methods at these operating points. The fidelity gain also allows Astra-Attn to use higher sparsity at selected operating points, reducing generation latency while remaining closer to the dense reference than Sol-Attn. Code is available at \\url{https://github.com/yuang-chen/Astra-Attn}.",
-      "url": "https://arxiv.org/abs/2612.40216v1",
-      "source": "arXiv AI radar",
-      "source_kind": "ai_radar",
-      "published": "2026-12-24T10:54:59+08:00",
-      "updated": "2026-12-24T10:54:59+08:00",
+      "abstract": "We present a general integration-by-parts (IBP) scheme for a given conservation law on a general spacetime metric, which will serve as the foundation for constructing a summation-by-parts (SBP) scheme for a spatial discretization. This IBP scheme is valid for any spatial dimension, spacetime foliation, provided that the slices are spatial, and a conserved current exists. Next, we apply this IBP scheme to a class of spherically symmetric and static backgrounds to derive our SBP scheme. We not only detail how to construct the SBP operators but also identify the variables on which they should act. Before concluding, we propose how the covariant artificial dissipation operators described in our previous works apply on curved manifolds. We perform our numerical tests on a class of nonlinear wave equations in the Schwarzschild background and obtain promising results. This work is our first attempt towards formulating the SBP scheme on curved manifolds, with the ultimate goal of applying it to the Einstein Field Equations on hyperboloidal slices.",
+      "url": "https://arxiv.org/abs/2612.41285v1",
+      "source": "arXiv gr-qc",
+      "source_kind": "arxiv_core",
+      "published": "2026-12-25T01:17:31+08:00",
+      "updated": "2026-12-25T01:17:31+08:00",
       "categories": [
-        "cs.CV",
-        "cs.LG"
+        "gr-qc",
+        "math-ph",
+        "math.AP"
       ],
       "doi": "",
       "journal": "arXiv",
       "score": 36,
-      "priority": "ai-news",
-      "area": "ai",
-      "tags": [
-        "AI/知识库/模型架构"
-      ],
+      "priority": "related",
+      "area": "core",
+      "tags": [],
       "noise_tags": [],
-      "matched_keywords": [
-        "transformer"
-      ],
+      "matched_keywords": [],
       "analysis": {
-        "zh_summary": "Sparse attention accelerates video diffusion by computing selected blocks exactly and approximating the rest.",
-        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "transformer",
-        "suggested_action": "作为 AI 工具/方法雷达，适合快速判断是否能迁移到论文检索或知识库流程。"
+        "zh_summary": "We present a general integration-by-parts (IBP) scheme for a given conservation law on a general spacetime metric, which will serve as the foundation for constructing a summation-by-parts (SBP) scheme for a spatial discretization.",
+        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
+        "method_or_signal": "arXiv gr-qc",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40131v1",
-      "title": "Agentic AI in Project Management",
+      "uid": "arxiv:2612.41271v1",
+      "title": "And spacetime emerges as already being",
       "authors": [
-        "Carlos J. Costa"
+        "O. C. Stoica"
       ],
-      "abstract": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This study establishes a vendor-neutral conceptual taxonomy, formulates a reference architecture with four layers for multi-agent PM orchestration, and develops a risk-stratified governance framework grounded in Sociotechnical Systems (STS) theory. The study uses a hybrid methodology that combines conceptual theory-building with design science, in three phases: a literature synthesis, a typology based on cognitive and operational dimensions, and the construction of design artifacts. The resulting framework delineates discriminative, reactive generative, and stateful agentic AI paradigms, specifies the technical layers required for multi-agent coordination, and calibrates human oversight across three risk-stratified regimes to preserve human justificatory authorship. By bridging technical multi-agent engineering with organizational governance theory, this research provides a foundational theoretical apparatus, an architectural blueprint for Project Management Offices (PMOs), and three testable propositions to guide empirical inquiry.",
-      "url": "https://arxiv.org/abs/2612.40131v1",
+      "abstract": "Relativistic spacetime has incredible explanatory power and survived all experiments up to date. But when one tries to combine it with quantum theory, internal tensions of quantum theory seem to be amplified in the context of a block universe, eg. superpositions involving different spacetime geometries, the wavefunction collapse, and the value-indefiniteness due to quantum contextuality. At the Fifth Spacetime Conference I proposed that the 4D spacetime is post-determined so that all past and future measurements have globally consistent results. This seems controversial since in the temporal picture it appears as requiring a conspiratorial fine tuning of the initial conditions. Apparently unrelated to this, in the previous Minkowski Meeting I presented an underdeterminacy between observables and their physical meanings, showing that to resolve it we have to go beyond pure relations and admit that the nature of the relata privileges certain observables as pertaining to spacetime, and that this nature is also responsible for our sentience. Now I propose that the observer's role entailed by this finding can post-determine the block universe without affecting the past structure, but only the assignment of physical meaning to the observables during observations. This results in a new unitary-evolution-only interpretation of quantum mechanics that doesn't require collapse, many-worlds, extra variables or a conspiratorial fine tuning of the initial conditions. It also entails a new kind of free-will that doesn't break causality or the block universe, being both libertarian and compatibilist. In this new framework, spacetime is still post-determined, but it appears as already being.",
+      "url": "https://arxiv.org/abs/2612.41271v1",
+      "source": "arXiv gr-qc",
+      "source_kind": "arxiv_core",
+      "published": "2026-12-25T01:08:57+08:00",
+      "updated": "2026-12-25T01:08:57+08:00",
+      "categories": [
+        "gr-qc",
+        "quant-ph"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 36,
+      "priority": "related",
+      "area": "core",
+      "tags": [],
+      "noise_tags": [],
+      "matched_keywords": [],
+      "analysis": {
+        "zh_summary": "Relativistic spacetime has incredible explanatory power and survived all experiments up to date.",
+        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
+        "method_or_signal": "arXiv gr-qc",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41344v1",
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "authors": [
+        "Tyler Morris",
+        "Carter Whitworth",
+        "Jennifer Martindale-Adams",
+        "Linda O. Nichols",
+        "Sharon Bowland",
+        "Yunhe Feng",
+        "Xiaopeng Zhao",
+        "Wenjun Zhou"
+      ],
+      "abstract": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.",
+      "url": "https://arxiv.org/abs/2612.41344v1",
       "source": "arXiv AI radar",
       "source_kind": "ai_radar",
-      "published": "2026-12-24T09:00:24+08:00",
-      "updated": "2026-12-24T09:00:24+08:00",
+      "published": "2026-12-25T02:00:43+08:00",
+      "updated": "2026-12-25T02:00:43+08:00",
       "categories": [
+        "cs.CL",
         "cs.AI",
-        "cs.CY"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 36,
-      "priority": "ai-news",
-      "area": "ai",
-      "tags": [
-        "AI/知识库/模型架构"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "agentic"
-      ],
-      "analysis": {
-        "zh_summary": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution.",
-        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "agentic",
-        "suggested_action": "作为 AI 工具/方法雷达，适合快速判断是否能迁移到论文检索或知识库流程。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39793v1",
-      "title": "State-Dependent Terms in Generalized Entropy and Violation of Quantum Focusing",
-      "authors": [
-        "Arvin Shahbazi-Moghaddam",
-        "Patrick Duy Tran"
-      ],
-      "abstract": "We show that the quantum focusing conjecture (QFC) fails in the Minkowski vacuum of brane-world gravity: for a sphere, null deformations that vanish at a point increase the quantum expansion there. The violation occurs for spheres of any size, so it can be realized within local effective field theory. We trace the violation to new state-dependent terms in the generalized entropy, which couple the geometry of the entangling surface to the shape dependence of the von Neumann entropy. These terms invalidate the standard argument that focusing at undeformed points follows from strong subadditivity. We briefly discuss their origin in matter-gravity couplings in the effective action and how to study them in more general theories.",
-      "url": "https://arxiv.org/abs/2612.39793v1",
-      "source": "arXiv GW/compact related, arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T03:00:01+08:00",
-      "updated": "2026-12-24T03:00:01+08:00",
-      "categories": [
-        "gr-qc",
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 36,
-      "priority": "related",
-      "area": "core",
-      "tags": [],
-      "noise_tags": [],
-      "matched_keywords": [],
-      "analysis": {
-        "zh_summary": "We show that the quantum focusing conjecture (QFC) fails in the Minkowski vacuum of brane-world gravity: for a sphere, null deformations that vanish at a point increase the quantum expansion there.",
-        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "arXiv GW/compact related, arXiv gr-qc",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39790v1",
-      "title": "Generalized Symmetries and Soft Gravitons",
-      "authors": [
-        "Saba Etezad-Razavi",
-        "Jaipratap Singh Grewal",
-        "Austin Joyce",
-        "Eric Y. Yang"
-      ],
-      "abstract": "We study the emergence of biform symmetries in the interactions of soft gravitons in nonlinear Einstein gravity, and their consequences. We first show that the effective field theory descriptions of soft gravitons interacting with heavy matter, or with highly energetic particles, display higher-form symmetries, which are effectively the same as those that appear in linearized gravity. We use the Ward identities of these symmetries to derive the leading and subleading soft graviton theorems. We then show that the conserved currents of these generalized (biform) symmetries can be integrated over null infinity to produce asymptotic symmetry charges, providing a link between the generalized symmetries of the graviton and asymptotic symmetries. These developments illustrate how generalized symmetries control the infrared of graviton scattering, and sharpen the sense in which the graviton can be viewed as a Goldstone.",
-      "url": "https://arxiv.org/abs/2612.39790v1",
-      "source": "arXiv GW/compact related, arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T03:00:01+08:00",
-      "updated": "2026-12-24T03:00:01+08:00",
-      "categories": [
-        "gr-qc",
-        "hep-ph",
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 36,
-      "priority": "related",
-      "area": "core",
-      "tags": [],
-      "noise_tags": [],
-      "matched_keywords": [],
-      "analysis": {
-        "zh_summary": "We study the emergence of biform symmetries in the interactions of soft gravitons in nonlinear Einstein gravity, and their consequences.",
-        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "arXiv GW/compact related, arXiv gr-qc",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39694v1",
-      "title": "Canonical Analysis of a Two-Oscillator Representation of the Reissner-Nordström Black Hole T-Region",
-      "authors": [
-        "Darko Radovančević",
-        "Ljubiša Nešić"
-      ],
-      "abstract": "The T-region of a nonextremal Reissner-Nordström black hole, whose geometry can be described by a homogeneous Kantowski-Sachs metric, is considered. Starting from the Einstein-Maxwell action with appropriate boundary terms, the Lagrangian of the model is derived and canonical analysis is carried out in the six-dimensional phase space for a fixed auxiliary integration interval and at fixed charge. Following an initial point canonical transformation, a non-point canonical transformation is constructed for nonzero charge using a type-2 generating function. In the corresponding sector of phase space, this transformation removes the explicit charge dependence from the Hamiltonian constraint, the canonical Hamiltonian, and the corresponding Lagrangian, while a boundary term in the action is identified. A second point transformation and lapse rescaling reduce the model to a system of two uncoupled harmonic oscillators of equal frequency, with the Hamiltonian constraint requiring their energies to be equal. The exact reconstruction of the Reissner-Nordström metric is demonstrated, and the interval of the evolution parameter corresponding to the black hole T-region is determined. The domain of validity of the oscillator representation is established, a special solution branch corresponding to the Bertotti-Robinson geometry is examined, and the mass function is analyzed, with clarification of the physical meaning of the resulting oscillators. It is shown that the model in the regular sector of phase space has only one physical degree of freedom, corresponding to a local canonical pair consisting of the mass function and its conjugate momentum.",
-      "url": "https://arxiv.org/abs/2612.39694v1",
-      "source": "arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T02:32:22+08:00",
-      "updated": "2026-12-24T02:32:22+08:00",
-      "categories": [
-        "gr-qc"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 36,
-      "priority": "related",
-      "area": "core",
-      "tags": [],
-      "noise_tags": [],
-      "matched_keywords": [],
-      "analysis": {
-        "zh_summary": "The T-region of a nonextremal Reissner-Nordström black hole, whose geometry can be described by a homogeneous Kantowski-Sachs metric, is considered.",
-        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "arXiv gr-qc",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39650v1",
-      "title": "A simple form of the Kerr-Newman and Reissner-Nordström black holes accelerating in a Bertotti-Robinson field",
-      "authors": [
-        "Marco Astorino",
-        "Andrea Di Pinto",
-        "Hryhorii Ovcharenko",
-        "Jiri Podolsky",
-        "Adriano Viganò"
-      ],
-      "abstract": "In this paper we present a novel, and remarkably simple, form of the solution of the Einstein-Maxwell equations that describes an accelerating, rotating and charged black hole immersed in an external Bertotti-Robinson electromagnetic field. The main physical and geometrical properties of this class are analyzed. In particular, we find that, in this new parametrization, the resulting temperature, entropy, mass, angular momentum and charge are exactly those of the usual Kerr-Newman black hole, without any modification arising from the external electromagnetic field. We also present a comprehensive description of all the possible black hole subcases contained in this family of solutions, which can be straightforwardly obtained by simply setting the corresponding physical parameter to zero. This in particular results to the direct identification of the non-twisting Reissner-Nordström black hole accelerating in a Bertotti-Robinson background. Regarding the relations with other representations, we identify this solution within the conformal-to-Carter Ovcharenko-Podolský class, we provide a direct connection of the non-twisting subcase to the Van den Bergh-Carminati class, and also to the Reissner-Nordström black hole in a Bertotti-Robinson field found by Alekseev.",
-      "url": "https://arxiv.org/abs/2612.39650v1",
-      "source": "arXiv GW/compact related, arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T02:11:35+08:00",
-      "updated": "2026-12-24T02:11:35+08:00",
-      "categories": [
-        "astro-ph.HE",
-        "gr-qc",
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 36,
-      "priority": "related",
-      "area": "core",
-      "tags": [],
-      "noise_tags": [],
-      "matched_keywords": [],
-      "analysis": {
-        "zh_summary": "In this paper we present a novel, and remarkably simple, form of the solution of the Einstein-Maxwell equations that describes an accelerating, rotating and charged black hole immersed in an external Bertotti-Robinson electromagnetic field.",
-        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "arXiv GW/compact related, arXiv gr-qc",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39628v1",
-      "title": "Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields",
-      "authors": [
-        "T. M. Guimarães",
-        "R. de C. Lima",
-        "S. H. Pereira"
-      ],
-      "abstract": "We investigate how the properties of self-gravitating spinor fields change when the fields obey second-order equations with a scalar self-interaction. The requirement that the fields satisfy the spinorial Klein--Gordon equation in curved spacetime fixes the nonminimal curvature coupling at $ξ=1/2$, for which the first-order factorized sector at vanishing self-interaction coupling ($Λ=0$) recovers the corresponding $κ$-Dirac stars. In the presence of self-interactions, the first-order radial relations are recovered in the weak-field limit, with the relative norm of their residuals decreasing as $(1-ν)^{3/2}$, where $ν$ is the frequency normalized by the mass scale of the spinor fields. By studying nodeless equilibrium families with different total angular momenta $j$, we find that the influence of the self-interaction on the matter distribution and geometry becomes less pronounced at larger $j$. The variational mass--charge relation shows the importance of the time component of the spin connection in the calculation of the Noether charge, and the stationary matter energy remains positive even in the presence of local violations of the energy conditions. For the shell solutions with $j=3/2$ and $5/2$, positive radial pressure allows pairs of light rings to appear at maximum compactness below $2/3$. For $j=1/2$, light rings are also found at $Λ=0$ when the solutions are continued beyond the point at which the coefficient of the Ricci scalar in the action vanishes at the center, with their formation suppressed along the extended families as $Λ$ increases beyond $Λ_c\\simeq 2.28$.",
-      "url": "https://arxiv.org/abs/2612.39628v1",
-      "source": "arXiv GW/compact related, arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T02:00:15+08:00",
-      "updated": "2026-12-24T02:00:15+08:00",
-      "categories": [
-        "gr-qc",
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 36,
-      "priority": "related",
-      "area": "core",
-      "tags": [],
-      "noise_tags": [],
-      "matched_keywords": [],
-      "analysis": {
-        "zh_summary": "We investigate how the properties of self-gravitating spinor fields change when the fields obey second-order equations with a scalar self-interaction.",
-        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "arXiv GW/compact related, arXiv gr-qc",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39611v1",
-      "title": "Spontaneous scalarization of interacting quark stars: the role of the trace of the stress-energy tensor",
-      "authors": [
-        "Stella Kiorpelidi",
-        "Robert B. Mann"
-      ],
-      "abstract": "Spontaneous scalarization of compact stars is driven by the trace $T$ of the matter stress-energy tensor: for a coupling function $α(φ)\\simeqβφ$, the general-relativistic (GR) configuration becomes tachyonically unstable where $βT>0$. We study this mechanism for self-bound quark stars described by the equation of state of interacting quark matter, whose interaction strength $\\barλ$ interpolates between the MIT bag model and a stiff limit. In the bag model the trace is negative throughout the star. Interactions raise it and, for $\\barλ\\gtrsim1.017$, create on the radially stable branch an inner region with $T>0$, in stars with compactness above $C^\\star\\simeq0.291$. We construct the scalarized solutions for the Damour-Esposito-Farèse (DEF) and Mendes-Ortiz (MO) couplings. For $β 0$ the DEF branches extend toward lower central pressures, where the GR star is linearly stable, and can develop an off-center pressure maximum, whereas the bounded MO coupling prevents this feedback and its branches extend toward higher pressures. At high central pressure the GR sequences, the critical couplings, and the MO branches are governed by the scale-free core of the star, which determines how they approach their limits.",
-      "url": "https://arxiv.org/abs/2612.39611v1",
-      "source": "arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T01:52:54+08:00",
-      "updated": "2026-12-24T01:52:54+08:00",
-      "categories": [
-        "gr-qc"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 36,
-      "priority": "related",
-      "area": "core",
-      "tags": [],
-      "noise_tags": [],
-      "matched_keywords": [],
-      "analysis": {
-        "zh_summary": "Spontaneous scalarization of compact stars is driven by the trace $T$ of the matter stress-energy tensor: for a coupling function $α(φ)\\simeqβφ$, the general-relativistic (GR) configuration becomes tachyonically unstable where $βT>0$.",
-        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "arXiv gr-qc",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39518v1",
-      "title": "A Tale of Two Periodicities: Schwinger Effect in Rindler Space",
-      "authors": [
-        "Suprit Singh"
-      ],
-      "abstract": "We investigate Schwinger pair production in a constant electric field as seen by a uniformly accelerated observer, using worldline instantons together with exact Rindler modes in scalar QED. The instantons form a one-parameter family labeled by the Killing energy $ω$ of the produced charge; a horizon winding number $\\mathcal N=Θ(ω)$ links the proper-time and Unruh periodicities, and separates pairs nucleated across the horizon from those nucleated inside the wedge. Along the family, the action splits into an Unruh--Boltzmann factor and a tunneling factor, and predicts a flat spectrum that ends at the energy $ω_*$ of the static instanton. An exact calculation in the Rindler analogue of the Unruh state gives, remarkably, a Fermi--Dirac spectrum at the Unruh temperature with Fermi level $ω_*$, even though the field is bosonic; it reproduces the instanton plateau, prefactor included, and adds a Boltzmann tail above $ω_*$. In Schwinger's in-vacuum, on the other hand, past-wedge pairs fill in the Fermi edge and the spectrum is flat. A laboratory that switches the field on at a finite time excludes these pairs, and its late-time spectrum is expected to be Fermi--Dirac, as we show at leading semiclassical order. The setting is thus a flat-space model for pair production near charged horizons and in analogue systems.",
-      "url": "https://arxiv.org/abs/2612.39518v1",
-      "source": "arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T01:05:11+08:00",
-      "updated": "2026-12-24T01:05:11+08:00",
-      "categories": [
-        "hep-th",
-        "gr-qc"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 36,
-      "priority": "related",
-      "area": "core",
-      "tags": [],
-      "noise_tags": [],
-      "matched_keywords": [],
-      "analysis": {
-        "zh_summary": "We investigate Schwinger pair production in a constant electric field as seen by a uniformly accelerated observer, using worldline instantons together with exact Rindler modes in scalar QED.",
-        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "arXiv gr-qc",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39486v1",
-      "title": "First principles approach to classical non-conservative gravity",
-      "authors": [
-        "Biswajit Sana",
-        "Anjani Kumar",
-        "Sandeep Aashish"
-      ],
-      "abstract": "We develop a first principles approach to classical non-conservative gravity using the doubled variables formalism developed by Galley. The perturbation theory for classical fields in this formalism is examined and it is shown that the first order perturbations can be treated with the doubled variables approach independently of the background fields. As a first application to gravity, we derive the Einstein field equation for a toy model of gravity minimally coupled to a scalar field that includes an additional non-conservative term at the first order of perturbation. Due to the perturbative treatment, in this toy model the background order dynamics remains identical to standard GR while the nonconservative effects are limited to first order, thus avoiding additional assumptions of past works.",
-      "url": "https://arxiv.org/abs/2612.39486v1",
-      "source": "arXiv gr-qc",
-      "source_kind": "arxiv_core",
-      "published": "2026-12-24T00:47:58+08:00",
-      "updated": "2026-12-24T00:47:58+08:00",
-      "categories": [
-        "gr-qc",
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 36,
-      "priority": "related",
-      "area": "core",
-      "tags": [],
-      "noise_tags": [],
-      "matched_keywords": [],
-      "analysis": {
-        "zh_summary": "We develop a first principles approach to classical non-conservative gravity using the doubled variables formalism developed by Galley.",
-        "why_relevant": "匹配关注项：来源优先级。 这是 gr-qc 每日新增或更新条目。",
-        "method_or_signal": "arXiv gr-qc",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39818v1",
-      "title": "Thermal AdS$_5$ black holes with a non-abelian topological twist",
-      "authors": [
-        "Soumya Adhikari",
-        "Junho Hong",
-        "Suhyun Lee"
-      ],
-      "abstract": "We construct a three-parameter family of static non-extremal black holes with an $SU(2)$ twist in five-dimensional $\\mathcal{N}=4$ Romans' gauged supergravity, which extends the supersymmetric extremal black hole of Nieder and Oz to finite temperature. The solutions are asymptotically locally AdS$_5$ with a hyperbolic horizon and are obtained by interpolating numerically between series expansions near the horizon and near the conformal boundary. We investigate their supersymmetric limit, which admits a family of non-extremal solutions that are smooth in Euclidean signature and reduce to the Nieder-Oz solution in the extremal limit. The renormalized on-shell action of these supersymmetric saddles is independent of the temperature and agrees, at leading order in the large $N$ limit, with minus the logarithm of the dual topologically twisted index of four-dimensional $\\mathcal{N}=2$ class $\\mathcal{S}$ theories on hyperbolic three-manifolds. Our results promote the known agreement between the entropy of the Nieder-Oz black hole and the twisted index to a first-principles test of holography based on the Euclidean gravitational path integral.",
-      "url": "https://arxiv.org/abs/2612.39818v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T03:03:48+08:00",
-      "updated": "2026-12-24T03:03:48+08:00",
-      "categories": [
-        "hep-th"
+        "cs.HC"
       ],
       "doi": "",
       "journal": "arXiv",
       "score": 34,
       "priority": "related",
-      "area": "related",
+      "area": "ai",
       "tags": [
-        "gr-qc 相关方向"
+        "AI/知识库/模型架构"
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "holography",
-        "AdS"
+        "large language model",
+        "LLM",
+        "retrieval-augmented generation",
+        "RAG"
       ],
       "analysis": {
-        "zh_summary": "We construct a three-parameter family of static non-extremal black holes with an $SU(2)$ twist in five-dimensional $\\mathcal{N}=4$ Romans' gauged supergravity, which extends the supersymmetric extremal black hole of Nieder and Oz to finite temperature.",
-        "why_relevant": "匹配关注项：gr-qc 相关方向。",
-        "method_or_signal": "holography, AdS",
+        "zh_summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality.",
+        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
+        "method_or_signal": "large language model, LLM, retrieval-augmented generation, RAG",
         "suggested_action": "相关性中等，适合保留链接后续筛选。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=r",
-      "title": "Abandonment of safe medical advice by large language models under patient resistance",
+      "uid": "arxiv:2612.41406v1",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
       "authors": [
-        "Aakash Reddy, Taeil Matthew Kim, Liam G. McCoy, Ashwin Ramaswamy, Xucheng Wang, Brian Eiss, Anita Ganti, Nonyerem Acholonu-Fomin, Alexander Fortenko, Sowmya Sanapala, Sung Eun Kim, Shruti Gupta, Girish Nadkarni, Nigam H. Shah, Eric Topol, Luyang Luo, Pranav Rajpurkar"
+        "Mehmet Iscan"
       ],
-      "abstract": "Science, Volume 394, Issue 6831, Page 1461-1466, December 2026.",
-      "url": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
-      "source": "Science",
-      "source_kind": "journal_general",
-      "published": "2026-12-24T15:00:05+08:00",
-      "updated": "2026-12-24T15:00:05+08:00",
-      "categories": [],
+      "abstract": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM was given constructed records with the repair. Over another retry, the last attempt gained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records only describing the fault gave the smaller LLM no such significant gain. To test the harm, it was given incorrect patches that tests mostly rejected. Any loss against stopping was below 0.05, but against another retry it was 0.082. In 400 streams replayed from 16 HumanEvalFix functions with incorrect patches that pass tests, a budget of 5 held the maximum net loss of the larger LLM to 4.0 functions, against 30.8 without one. Three properties are proved for any record, if assessments are correct, cost and harm are bounded, and no issue affects another. A solution that passed the tests is never replaced. While the budget lasts, even an oracle selector of the same retry or last attempt gains at most the cost of one per failed issue over making both, apart from test errors. In every run, the net loss of last attempts stays within the budget. Memory can add solutions within a preset loss limit, without learning which records to trust.",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T02:43:14+08:00",
+      "updated": "2026-12-25T02:43:14+08:00",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
       "doi": "",
-      "journal": "Science",
-      "score": 32,
+      "journal": "arXiv",
+      "score": 30,
+      "priority": "related",
+      "area": "ai",
+      "tags": [
+        "AI/知识库/模型架构"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "large language model",
+        "LLM"
+      ],
+      "analysis": {
+        "zh_summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory.",
+        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
+        "method_or_signal": "large language model, LLM",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41332v1",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "authors": [
+        "Yuchi Wang",
+        "Xinyu Fang",
+        "Rongyao Fang",
+        "Tiancheng Gu",
+        "Weihao Yu",
+        "Xilin Wei",
+        "Yizhou Wang",
+        "Dayiheng Liu",
+        "Hongsheng Li",
+        "Shuai Bai"
+      ],
+      "abstract": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+      "url": "https://arxiv.org/abs/2612.41332v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T01:55:10+08:00",
+      "updated": "2026-12-25T01:55:10+08:00",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 30,
+      "priority": "related",
+      "area": "ai",
+      "tags": [
+        "AI/知识库/模型架构"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "large language model",
+        "tool use"
+      ],
+      "analysis": {
+        "zh_summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts.",
+        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
+        "method_or_signal": "large language model, tool use",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41317v1",
+      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+      "authors": [
+        "Muralidhar Kurni",
+        "Ramesh Krishnamaneni"
+      ],
+      "abstract": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations. We establish exactness, structural complexity and certificate language boundaries. In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables within each configuration. In one dense binary case semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient (9.50-fold), but a matched factored kernel takes 30.84 ms. In a separate scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments. Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none. The deny weighted episode yields no certified allows, exposing the difference between certification and continuation. Leases block 13 of 78 attempted policy updates. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated",
+      "url": "https://arxiv.org/abs/2612.41317v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T01:45:44+08:00",
+      "updated": "2026-12-25T01:45:44+08:00",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 30,
+      "priority": "related",
+      "area": "ai",
+      "tags": [
+        "AI/知识库/模型架构"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "LLM",
+        "AI agent"
+      ],
+      "analysis": {
+        "zh_summary": "An AI agent may plan offline without current authority to invoke tools.",
+        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
+        "method_or_signal": "LLM, AI agent",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41336v1",
+      "title": "Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data",
+      "authors": [
+        "Zheyang Chen",
+        "Zelong Zhang",
+        "Joanna Kiryluk",
+        "for the IceCube Collaboration"
+      ],
+      "abstract": "IceCube, the world's largest neutrino observatory, has been continuously collecting data since its completion in 2011. We present preliminary results on the diffuse astrophysical neutrino flavor composition using 13 years of IceCube double cascade data, combined with 8.2 years of through-going tracks and 10.5 years of single cascades. The analysis aims to tag tau neutrino ($ν_τ$) charged-current interactions by exploiting the characteristic double-cascade topology arising from tau production and decay in cascade events. By applying optimized quality cuts and Boosted Decision Trees, the muon- and electron-neutrino backgrounds of atmospheric and astrophysical origin in the pre-filtered contained cascade sample are significantly reduced, achieving an expected $ν_τ$ purity of 90% in the final candidate sample. Using updated optical ice models in the simulation and reconstruction framework, we achieve a 2 m resolution for tau decay length in candidate double-cascade events with decay lengths greater than 10 m and reconstructed total energies above 30 TeV. We identify six $ν_τ$ candidates in 13 years of double cascade data, in agreement with Monte Carlo simulations. Two of them were previously identified in other IceCube tau neutrino searches. Our results strengthen constraints on the $ν_τ$ component at Earth and provide insight into astrophysical neutrino production mechanisms.",
+      "url": "https://arxiv.org/abs/2612.41336v1",
+      "source": "arXiv GW/compact related",
+      "source_kind": "arxiv_related",
+      "published": "2026-12-25T01:58:25+08:00",
+      "updated": "2026-12-25T01:58:25+08:00",
+      "categories": [
+        "astro-ph.HE"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 29,
+      "priority": "related",
+      "area": "related",
+      "tags": [
+        "天文/高能相关"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "neutrino"
+      ],
+      "analysis": {
+        "zh_summary": "IceCube, the world's largest neutrino observatory, has been continuously collecting data since its completion in 2011.",
+        "why_relevant": "匹配关注项：天文/高能相关。",
+        "method_or_signal": "neutrino",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41435v1",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "authors": [
+        "Guanlin Mo",
+        "Kangke Cheng",
+        "Hu Ding"
+      ],
+      "abstract": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is exactly 1.5934986... The first proof took two campaigns: one found a candidate for the exact value, together with constructions that approach it from below, and the next started from its claims and proved the value. The second proof works directly on the triangulations, without the chains of disks through which the best bounds had been proved since 2011. We have checked both proofs, and their numerical steps are verified with interval arithmetic. Ramulus also starts lines of research. From one paragraph that describes a topic, it poses research questions and assesses the impact, novelty and feasibility of each question after a first attempt to answer it. A campaign on one of these questions produced a complete study that certifies, query by query, what a dense retrieval index cannot retrieve. Together, these results span every stage of a line of research, from the first idea to closure.",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T02:57:07+08:00",
+      "updated": "2026-12-25T02:57:07+08:00",
+      "categories": [
+        "cs.AI"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 28,
       "priority": "related",
       "area": "ai",
       "tags": [
@@ -1265,7 +1030,7 @@
         "large language model"
       ],
       "analysis": {
-        "zh_summary": "Science, Volume 394, Issue 6831, Page 1461-1466, December 2026.",
+        "zh_summary": "Hard research problems are solved over the long term.",
         "why_relevant": "匹配关注项：AI/知识库/模型架构。",
         "method_or_signal": "large language model",
         "suggested_action": "相关性中等，适合保留链接后续筛选。"
@@ -1273,61 +1038,26 @@
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.39796v1",
-      "title": "Towards a holographic dual description of de Sitter shockwave scattering",
+      "uid": "arxiv:2612.41428v1",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
       "authors": [
-        "Tommaso Marini",
-        "Herman Verlinde"
+        "Shabnam Hassani",
+        "Amin Nikanjam",
+        "Soroosh Shahtalebi"
       ],
-      "abstract": "We study the shockwave scattering amplitude in 3D de Sitter gravity and make a direct comparison with the out-of-time-ordered amplitude of HKLL-type operators in a pair of double-scaled SYK models. We show that the SYK amplitude exactly reproduces the gravity answer to all orders in the $G_N$ eikonal expansion. The holographic mapping identifies the impact angle of the de Sitter scattering process with the Euclidean time difference between the two sets of operators in the OTOC. The angular shockwave profile along the horizon and the opening angle of the 3D geometry follow on the SYK side from the KMS restriction that selects a $2πv<2π$ segment of the `fake' thermal circle. The geometric basis for the holographic dictionary is the direct parallel between Streicher's twisted two-point function and the shockwave jump in de Sitter spacetime. To make the correspondence work, the two SYK models must be treated as each other's complex conjugate. We comment on possible microscopic realizations of such a complex pair of SYK models.",
-      "url": "https://arxiv.org/abs/2612.39796v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T03:00:02+08:00",
-      "updated": "2026-12-24T03:00:02+08:00",
-      "categories": [
-        "hep-th"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 32,
-      "priority": "related",
-      "area": "related",
-      "tags": [
-        "gr-qc 相关方向"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "de Sitter"
-      ],
-      "analysis": {
-        "zh_summary": "We study the shockwave scattering amplitude in 3D de Sitter gravity and make a direct comparison with the out-of-time-ordered amplitude of HKLL-type operators in a pair of double-scaled SYK models.",
-        "why_relevant": "匹配关注项：gr-qc 相关方向。",
-        "method_or_signal": "de Sitter",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.40277v1",
-      "title": "Improving Attacks on Agents with Adversarial Decision Support",
-      "authors": [
-        "Roman Belaire",
-        "Ramayya Krishnan"
-      ],
-      "abstract": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent may be vulnerable to manipulation via an email inbox. Contemporary approaches to this problem, including open-ended generation and heuristic search, rely on well-defined heuristics or tuned agent priors. The proposed Adversarial Decision Support Harness (ADSH) provides a reusable, learnable abstraction for LLM agents to construct prompt injections using sets of adversarial tools. By constraining each attack to a series of decisions with fixed sets of tools, ADSH-supported agents demonstrate state-of-the-art adversarial performance against frontier reasoning models on popular prompt injection benchmarks, increasing the attack success rate of GPT-4o against large models (e.g. GPT-6-Luna, Gemini-2.5-Pro) from under 30\\% to over 95\\% with the harness in AgentDojo and MCPTox environments. Further, we demonstrate that after ADSH critics are trained, the harness can be applied to other attacker LLMs and against new target agents with similar success.",
-      "url": "https://arxiv.org/abs/2612.40277v1",
+      "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.",
+      "url": "https://arxiv.org/abs/2612.41428v1",
       "source": "arXiv AI radar",
       "source_kind": "ai_radar",
-      "published": "2026-12-24T12:10:04+08:00",
-      "updated": "2026-12-24T12:10:04+08:00",
+      "published": "2026-12-25T02:55:17+08:00",
+      "updated": "2026-12-25T02:55:17+08:00",
       "categories": [
         "cs.AI",
         "cs.LG"
       ],
       "doi": "",
       "journal": "arXiv",
-      "score": 30,
+      "score": 28,
       "priority": "related",
       "area": "ai",
       "tags": [
@@ -1335,176 +1065,75 @@
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "LLM",
-        "reasoning model"
+        "large language model"
       ],
       "analysis": {
-        "zh_summary": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks.",
+        "zh_summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement.",
         "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "LLM, reasoning model",
+        "method_or_signal": "large language model",
         "suggested_action": "相关性中等，适合保留链接后续筛选。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40210v1",
-      "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+      "uid": "arxiv:2612.41423v1",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
       "authors": [
-        "Mirae Kim",
-        "Seonghun Jeong",
-        "Youngjun Kwak",
-        "Youngjun Jo",
-        "Hyunchul Ahn",
-        "Seulgi Choi",
-        "Daehee Han",
-        "Hyunkyu Kim",
-        "Mansik Kim",
-        "Subin Kim",
-        "Yejin Lee",
-        "Yunseung Lee",
-        "Juyoung Oh",
-        "Jongseok Park",
-        "Junoh Park",
-        "Hyunseo Shin",
-        "Jungmin Son",
-        "Yeeun Yoo"
+        "Mika Littor",
+        "Aakanksha Naik",
+        "Eric Horvitz",
+        "Tom Hope"
       ],
-      "abstract": "We present FinDecide, a systematic evaluation of decision models for Korean financial AI services. Despite the explosive growth of decision models, their capabilities and practical applicability in the Korean financial domain remain underexplored. FinDecide covers 12 datasets, eight of which were developed by KakaoBank's Financial Tech Lab, across 21 experimental settings. The evaluation spans both financial AI applications and their supporting tasks, such as smishing detection, retrieval quality assessment, and harmful query detection. We evaluate 20 decision models across text, image, and audio tasks and compare their accuracy, macro-F1, and latency with those of large language models (LLMs) in a zero-shot setting. Performance varies widely across tasks: no single decision model performs best on all of them, and neither proprietary nor Korean-specialized models show a consistent advantage. Decision models are generally faster than LLMs, and across text tasks, the best decision model comes close to the best proprietary LLM in both average accuracy (84.8% vs. 85.8%) and macro-F1 (82.2% vs. 84.1%). These findings suggest that decision models offer a practical starting point for new tasks, while task-specific models or LLMs may be needed where higher performance is required. Finally, we identify Korean financial knowledge as a key area for improvement, where most decision models still lag behind proprietary LLMs.",
-      "url": "https://arxiv.org/abs/2612.40210v1",
+      "abstract": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
+      "url": "https://arxiv.org/abs/2612.41423v1",
       "source": "arXiv AI radar",
       "source_kind": "ai_radar",
-      "published": "2026-12-24T10:45:25+08:00",
-      "updated": "2026-12-24T10:45:25+08:00",
+      "published": "2026-12-25T02:54:27+08:00",
+      "updated": "2026-12-25T02:54:27+08:00",
       "categories": [
         "cs.CL",
+        "cs.AI",
+        "cs.DL"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 28,
+      "priority": "related",
+      "area": "ai",
+      "tags": [
+        "AI/知识库/模型架构"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "knowledge base"
+      ],
+      "analysis": {
+        "zh_summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy.",
+        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
+        "method_or_signal": "knowledge base",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41408v1",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "authors": [
+        "Hazel Mak"
+      ],
+      "abstract": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never drops: $a(P)\\le a(\\mathrm{Aut}\\,P)$ for every finite nonabelian $p$-group $P$. Second, when $\\mathrm{Aut}\\,P$ is a $p$-group and the rank does not grow, a natural measure of how far $P$ is from having a normal elementary abelian subgroup of largest order strictly decreases, unless it is already zero. In a periodic tower both quantities are constant, and what remains is a short analysis of $p$-groups with a normal elementary abelian subgroup of largest order. The argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean; an appendix describes how.",
+      "url": "https://arxiv.org/abs/2612.41408v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T02:43:56+08:00",
+      "updated": "2026-12-25T02:43:56+08:00",
+      "categories": [
+        "math.GR",
         "cs.AI"
       ],
       "doi": "",
       "journal": "arXiv",
-      "score": 30,
-      "priority": "related",
-      "area": "ai",
-      "tags": [
-        "AI/知识库/模型架构"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "large language model",
-        "LLM"
-      ],
-      "analysis": {
-        "zh_summary": "We present FinDecide, a systematic evaluation of decision models for Korean financial AI services.",
-        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "large language model, LLM",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.40208v1",
-      "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
-      "authors": [
-        "Taolin Zhang",
-        "Hanyu Wang",
-        "Weizhi Du",
-        "Tingyuan Hu",
-        "Jiuheng Wan",
-        "Jian Liao",
-        "Xiaofeng He",
-        "Chengyu Wang",
-        "Richang Hong"
-      ],
-      "abstract": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction. Editing every agent is one fix, but its cost grows with the number of roles. We instead study a setting in which only one designated agent is edited, and ask whether this single intervention can still improve system-level behavior. We identify the main failure mode as interaction-induced representation shift: multi-agent context changes the internal representation used to retrieve the edited fact and can weaken a standard edit. We propose MAKE (Multi-Agent Knowledge Editing), a two-stage framework for multi-agent knowledge editing. Conflicting Peer-Context Mining collects deployment-relevant contexts, and Wasserstein-robust multi-key editing enforces the target association on clean and contextual keys while minimizing a tractable upper bound on worst-case off-support activation. We also derive an off-support sensitivity bound for unseen contextual deviations. Experiments on two LLM families and three representative multi-agent architectures show large drops from isolated edit success to final system success for standard editors. MAKE improves multi-agent edit success and conflict robustness while maintaining competitive generalization and preservation under comparable computational cost. It also remains stable under sequential edits, achieving limited degradation of general-purpose capabilities.",
-      "url": "https://arxiv.org/abs/2612.40208v1",
-      "source": "arXiv AI radar",
-      "source_kind": "ai_radar",
-      "published": "2026-12-24T10:43:14+08:00",
-      "updated": "2026-12-24T10:43:14+08:00",
-      "categories": [
-        "cs.CL"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 30,
-      "priority": "related",
-      "area": "ai",
-      "tags": [
-        "AI/知识库/模型架构"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "large language model",
-        "LLM"
-      ],
-      "analysis": {
-        "zh_summary": "Knowledge editing for large language models is usually developed and evaluated in isolated settings.",
-        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "large language model, LLM",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.40148v1",
-      "title": "Adaptive Macro Learning",
-      "authors": [
-        "Richa Rastogi",
-        "Thorsten Joachims"
-      ],
-      "abstract": "Interactive learning for long-horizon tasks, such as LLM-based agentic tasks, recommender systems, and dialogue systems is crucial for real world deployment. In many of these systems, the primary objective of interest is available after a long horizon (e.g., episode outcome of a web shopping agent, outcome after multi-turn interaction in a recommender system) but optimizing for this macro outcome is difficult due to sparse rewards, credit assignment issues, and long context. To overcome these challenges, recent research proposes heuristics that use dense micro feedback with sparse macro feedback. In this work, we study and identify the conditions where micro feedback can improve the macro objective of interest. We then propose a principled method to leverage rich but imperfect micro feedback such that the overall gradient update improves the macro level performance. Empirical analysis on a synthetic task shows that our method adapts under varying conditions and remains competitive while learning more efficiently than existing baselines.",
-      "url": "https://arxiv.org/abs/2612.40148v1",
-      "source": "arXiv AI radar",
-      "source_kind": "ai_radar",
-      "published": "2026-12-24T09:27:25+08:00",
-      "updated": "2026-12-24T09:27:25+08:00",
-      "categories": [
-        "cs.LG"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 30,
-      "priority": "related",
-      "area": "ai",
-      "tags": [
-        "AI/知识库/模型架构"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "LLM",
-        "agentic"
-      ],
-      "analysis": {
-        "zh_summary": "Interactive learning for long-horizon tasks, such as LLM-based agentic tasks, recommender systems, and dialogue systems is crucial for real world deployment.",
-        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "LLM, agentic",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39784v1",
-      "title": "Wide unseen companions to white dwarfs within 500pc from joint Gaia DR4 and multi-epoch archival astrometry",
-      "authors": [
-        "Simone Scaringi",
-        "Paul J. Groot",
-        "Christian Knigge",
-        "James Munday",
-        "Kieran O'Brien"
-      ],
-      "abstract": "White dwarfs (WDs) are well suited to searches for unseen companions because photometry alone can rule out main-sequence companions. Gaia Data Release 4 (DR4) provides orbits for such binaries only up to periods of ~6.5 yr, just beyond its 5.5 yr baseline. Wider companions show up as excess astrometric scatter and curved arcs. In work carried out largely by generative AI agents, we search for such companions to WDs within 500 pc that have no DR4 orbit, adding SDSS, Pan-STARRS1 and ZTF positions spanning up to 26 yr. Of 48 isolated WDs with excess astrometric scatter and photometry consistent with a single WD, 28 show orbital motion. For 13 of these, the archival positions pin down the period (5-15 yr) and show mostly modest eccentricities, none with Gaia data alone. The other 15 are open arcs, with lower limits on their periods. Only Gaia BH27 requires a companion that is neither a WD nor a neutron star (NS): a black hole (BH) of $8.1^{+1.1}_{-0.9}\\,M_\\odot$, the nearest known at 130 pc. The $0.84\\pm0.04\\,M_\\odot$ WD J1203-0351 has a companion of $1.35^{+0.27}_{-0.19}\\,M_\\odot$, a NS or a massive WD, and three open arcs could host a NS, BH or WD. Most of the other 23 are probably wide double WDs. These masses assume random orientations and log-uniform priors on companion mass and period. With Gaia data alone, a Gaussian prior on the Thiele-Innes elements, which favours large orbits, would raise the lower mass limits of open arcs about sevenfold, making many WD companions appear to require a NS or BH.",
-      "url": "https://arxiv.org/abs/2612.39784v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T03:00:00+08:00",
-      "updated": "2026-12-24T03:00:00+08:00",
-      "categories": [
-        "astro-ph.SR",
-        "astro-ph.GA",
-        "astro-ph.HE"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 30,
+      "score": 28,
       "priority": "related",
       "area": "ai",
       "tags": [
@@ -1515,7 +1144,7 @@
         "AI agent"
       ],
       "analysis": {
-        "zh_summary": "White dwarfs (WDs) are well suited to searches for unseen companions because photometry alone can rule out main-sequence companions.",
+        "zh_summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant.",
         "why_relevant": "匹配关注项：AI/知识库/模型架构。",
         "method_or_signal": "AI agent",
         "suggested_action": "相关性中等，适合保留链接后续筛选。"
@@ -1523,27 +1152,27 @@
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.39526v1",
-      "title": "Machine learning holomorphic modular forms via eta products",
+      "uid": "arxiv:2612.41392v1",
+      "title": "Waterproof River: An AI Tutor for Waterproof",
       "authors": [
-        "Bastien Duboeuf",
-        "Abhiram Kidambi",
-        "Axel Kleinschmidt"
+        "Dick Arends",
+        "Pim Otte",
+        "Mikołaj Pujanek",
+        "Jim Portegies"
       ],
-      "abstract": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. We discuss applications and extensions of our methods. We also provide explanations of classical arguments and algorithms for how one can do this exactly in simple cases, although the applicability of this method is soon overtaken by ML methods.",
-      "url": "https://arxiv.org/abs/2612.39526v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T01:11:44+08:00",
-      "updated": "2026-12-24T01:11:44+08:00",
+      "abstract": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof syntax, and asking questions on the lecture notes. We present its implementation and discuss how such a tool could evolve based on in-class experience.",
+      "url": "https://arxiv.org/abs/2612.41392v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T02:33:29+08:00",
+      "updated": "2026-12-25T02:33:29+08:00",
       "categories": [
-        "math.NT",
-        "cs.LG",
-        "hep-th"
+        "cs.AI",
+        "cs.HC"
       ],
-      "doi": "",
+      "doi": "10.4204/EPTCS.460.7",
       "journal": "arXiv",
-      "score": 30,
+      "score": 28,
       "priority": "related",
       "area": "ai",
       "tags": [
@@ -1551,181 +1180,38 @@
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "transformer"
+        "LLM"
       ],
       "analysis": {
-        "zh_summary": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients.",
+        "zh_summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof.",
         "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "transformer",
+        "method_or_signal": "LLM",
         "suggested_action": "相关性中等，适合保留链接后续筛选。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40166v1",
-      "title": "Exploring the transverse scale of scattering screens through scintillation of pulsars in globular clusters",
+      "uid": "arxiv:2612.41368v1",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
       "authors": [
-        "Qiuyi He",
-        "Xun Shi",
-        "Yuanshang Huang",
-        "Dandan Zhang",
-        "Dongzi Li",
-        "Weiwei Zhu",
-        "Di Li"
+        "Yingxin Li",
+        "Mingqiao Liu",
+        "Kaiyu Jiang",
+        "Yiyang Fan",
+        "Muxi Diao",
+        "Lele Yang",
+        "Chunyang Li",
+        "Xikai Liu",
+        "Xiaohui Chen",
+        "Bin Wen",
+        "Tingting Gao"
       ],
-      "abstract": "Secondary spectrum analysis of pulsar scintillation is a powerful tool for probing the line-of-sight (LoS) positions and effective velocities of scattering screens in the interstellar medium (ISM). Single LoS observations cannot adequately measure the transverse physical scales of scintillation screens, a constraint essential for revealing the physical nature of the screens. Exploiting the dense LoS distribution of globular cluster pulsars, we present a systematic scintillation study of M5, M13, and M15 using observational data from the Five-hundred-meter Aperture Spherical radio Telescope (FAST). The highly consistent scintillation arc curvatures among four M5 pulsars indicate a common foreground scattering screen with a transverse angular extent of $> 49''$, while their prominent bandwidth variations reveal a severe transverse gradient in electron density fluctuations on sub-parsec scales. For M13, two-dimensional autocovariance analysis reveals dual scintillation modes, allowing us to constrain the transverse angular scale of the medium responsible for large-bandwidth scintillation to $\\gtrsim 12''$ (potentially $> 30''$) and that for the small-bandwidth mode to $\\gtrsim 93''$. The shorter scintillation timescale of M15A, relative to M15B and M15E, suggests stronger scattering along its LoS. By utilizing small-angular-separation pulsar systems to constrain scattering screens, we establish dense pulsar arrays as powerful multi-sightline probes for resolving the transverse spatial structure of the ISM.",
-      "url": "https://arxiv.org/abs/2612.40166v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T09:56:07+08:00",
-      "updated": "2026-12-24T09:56:07+08:00",
-      "categories": [
-        "astro-ph.GA",
-        "astro-ph.HE"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 29,
-      "priority": "related",
-      "area": "related",
-      "tags": [
-        "天文/高能相关"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "pulsar"
-      ],
-      "analysis": {
-        "zh_summary": "Secondary spectrum analysis of pulsar scintillation is a powerful tool for probing the line-of-sight (LoS) positions and effective velocities of scattering screens in the interstellar medium (ISM).",
-        "why_relevant": "匹配关注项：天文/高能相关。",
-        "method_or_signal": "pulsar",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39735v1",
-      "title": "Hadronic cosmic-ray interactions in molecular clouds: gamma-ray, neutrino, and secondary particle fluxes from a full six-species nuclear composition",
-      "authors": [
-        "Luiz A. Stuani Pereira",
-        "Luan Torres"
-      ],
-      "abstract": "We present a Geant4 Monte Carlo simulation of cosmic-ray (CR) hadronic interactions in a spherical molecular cloud (${\\sim}5400\\,M_\\odot$, 13 concentric shells, $r^{-1.2}$ density profile) using six primary species (p, He, C, O, Si, Fe) drawn from GalProp-HelMod local interstellar spectra from 1 GeV/nuc to 1 PeV/nuc, where pion production and nuclear spallation dominate the secondary output. We compute, for the first time within this framework, radial energy deposition profiles, per-layer secondary production rates, and differential fluxes of all emerging stable secondaries for the full nuclear CR composition. Energy deposition scales as $Z^2$, with the secondary cascade supplying ${\\geq}92$% of the deposited energy in the dense core for all species. Alpha particles produce the highest integrated gamma-ray flux (0.125 cm$^{-2}$ s$^{-1}$ sr$^{-1}$ above 100 MeV), followed by protons ($6.71\\times10^{-2}$ cm$^{-2}$ s$^{-1}$ sr$^{-1}$); together they account for ${\\approx}96$% of the total emerging gamma-ray and neutrino fluxes. A robust composition diagnostic emerges in the neutrino sector: the $ν_e/\\barν_e$ ratio above 100 MeV decreases from ${\\approx}6.4$ for protons, driven by the $π^+/π^-\\approx 8$-$11$ charge asymmetry, to ${\\approx}2.8$ for $N{=}Z$ nuclei (C, O, Si), directly encoding the isospin content of the primary CR beam. Secondary nuclear clusters ($d$, $t$, $^3$He, $α$, and heavier ions up to $Z=26$) emerge only for primaries heavier than protons; light clusters reach ${\\approx}32$% of the secondary proton flux for alpha primaries, while heavy-ion fragments remain one to two orders of magnitude below the secondary proton channel.",
-      "url": "https://arxiv.org/abs/2612.39735v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T02:51:16+08:00",
-      "updated": "2026-12-24T02:51:16+08:00",
-      "categories": [
-        "astro-ph.HE"
-      ],
-      "doi": "10.1103/2crw-p17x",
-      "journal": "arXiv",
-      "score": 29,
-      "priority": "related",
-      "area": "related",
-      "tags": [
-        "天文/高能相关"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "neutrino"
-      ],
-      "analysis": {
-        "zh_summary": "We present a Geant4 Monte Carlo simulation of cosmic-ray (CR) hadronic interactions in a spherical molecular cloud (${\\sim}5400\\,M_\\odot$, 13 concentric shells, $r^{-1.2}$ density profile) using six primary species (p, He, C, O, Si, Fe) drawn from GalProp-HelMod local interstellar spectra from 1 GeV/nuc to 1 PeV/nuc, where pion production and nuclear spalla...",
-        "why_relevant": "匹配关注项：天文/高能相关。",
-        "method_or_signal": "neutrino",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39665v1",
-      "title": "Bayesian phase-coherent timing of the Be/X-ray pulsar 2S 1553-542: a 16-yr orbital ephemeris and a spin-up rate scaling as $L^{1.3}$",
-      "authors": [
-        "Subhadeep Dutta",
-        "Sabyasachi Pal"
-      ],
-      "abstract": "Be/X-ray binary pulsars are natural laboratories for measuring parameters related to binary orbits and accretion torques, but within one outburst the orbital Doppler shifts and the intrinsic spin-up are hard to separate. For 2S 1553-542, previous orbital solutions rely on single outbursts and diverge when extrapolated across epochs. In this paper, we have studied its timing across four Type~II outbursts spanning 16 yr (2008, 2015, 2021 and 2024 outbursts) using RXTE, Fermi/GBM, NICER, Swift and NuSTAR data. We present the first phase-coherent timing solution of the 2008 RXTE observations: 285 pulse arrival times are fitted with a Keplerian orbit, a cubic spin-frequency polynomial (quartic in phase) and Gaussian-process timing noise in a Bayesian framework. These data alone determine all five orbital elements: $P_{\\rm orb}=31.373\\pm0.011$ d, $T_{π/2}={\\rm MJD}\\,54485.508\\pm0.009$, $a_{\\rm x}\\sin i=203.1\\pm0.2$ lt-s, $e=0.0353\\pm0.0004$ and $ω=164.0^\\circ\\pm0.7^\\circ$. This solution is confirmed by an independent pint fit (agreeing within $0.15σ$), as well as by period-domain fits, synthetic-data simulations and a Swift/XRT pulse period measurement. Combining the orbital epochs of all four outbursts, we obtain a 16-yr ephemeris with $P_{\\rm orb}=31.36636\\pm0.00011$ d, about 100 times more precise than earlier estimates, and predict the periastron passages of 2027-2030 within 0.07 d. With the Swift/BAT flux as a common luminosity proxy, the spin-up rate follows $\\dotν\\propto L_{\\rm X}^α$ with $α=1.30\\pm0.07$, steeper than the slow-rotator value of $6/7$, and NICER timing confirms the predicted change in spin-up within the 2021 outburst. These results provide a reliable orbit for planning observations and for future pulse-phase-resolved studies.",
-      "url": "https://arxiv.org/abs/2612.39665v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T02:19:59+08:00",
-      "updated": "2026-12-24T02:19:59+08:00",
-      "categories": [
-        "astro-ph.HE"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 29,
-      "priority": "related",
-      "area": "related",
-      "tags": [
-        "天文/高能相关"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "pulsar"
-      ],
-      "analysis": {
-        "zh_summary": "Be/X-ray binary pulsars are natural laboratories for measuring parameters related to binary orbits and accretion torques, but within one outburst the orbital Doppler shifts and the intrinsic spin-up are hard to separate.",
-        "why_relevant": "匹配关注项：天文/高能相关。",
-        "method_or_signal": "pulsar",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.39605v1",
-      "title": "Diffuse Galactic gamma-ray and neutrino emission in a model with slow cosmic-ray diffusion in the Galactic disk",
-      "authors": [
-        "Z. F. Zhu",
-        "S. Koldobskiy",
-        "M. Kachelrieß",
-        "A. Neronov",
-        "D. Semikoz"
-      ],
-      "abstract": "The spectral features in the primary and secondary cosmic ray (CR) fluxes can be associated to individual sources of source groups in a model in which CRs diffuse slowly through the Galactic disk. Within this model, local CR measurements do not represent the average Galactic CR spectrum properties and hence cannot be used directly for the modeling of the diffuse Galactic gamma-ray and neutrino emission. We explore constraints on the average spectra of CR nuclei and electrons in the Galactic disk imposed by gamma-ray and neutrino data and find that the data are broadly consistent with a simple model of an average Galactic CR population characterized by a broken power-law rigidity spectrum with the slope $Γ_1 \\simeq 2.63 \\pm 0.02$ up to the break rigidity ${R}_{\\rm br} \\simeq (0.13 \\pm 0.03)$ PV, and a softer high-rigidity slope $Γ_2 \\simeq 3.09 \\pm 0.12$. Gamma-ray and neutrino data also indicate that the average electron flux in the disk extends to a higher energy ($\\simeq 10$ TeV) compared to the local electron spectrum.",
-      "url": "https://arxiv.org/abs/2612.39605v1",
-      "source": "arXiv GW/compact related",
-      "source_kind": "arxiv_related",
-      "published": "2026-12-24T01:48:53+08:00",
-      "updated": "2026-12-24T01:48:53+08:00",
-      "categories": [
-        "astro-ph.HE"
-      ],
-      "doi": "",
-      "journal": "arXiv",
-      "score": 29,
-      "priority": "related",
-      "area": "related",
-      "tags": [
-        "天文/高能相关"
-      ],
-      "noise_tags": [],
-      "matched_keywords": [
-        "neutrino"
-      ],
-      "analysis": {
-        "zh_summary": "The spectral features in the primary and secondary cosmic ray (CR) fluxes can be associated to individual sources of source groups in a model in which CRs diffuse slowly through the Galactic disk.",
-        "why_relevant": "匹配关注项：天文/高能相关。",
-        "method_or_signal": "neutrino",
-        "suggested_action": "相关性中等，适合保留链接后续筛选。"
-      },
-      "ai_blocked": false
-    },
-    {
-      "uid": "arxiv:2612.40264v1",
-      "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
-      "authors": [
-        "Nova-Silicon Team"
-      ],
-      "abstract": "A netlist specifies which terminals connect, but leaves the drawing to the engineer. GUARD is a circuit design kit (CDK) [1] that turns analog netlists into verified schematics. A deterministic engine places devices, routes wires, and reconstructs connectivity from the drawing. When several layouts are plausible, a foundation model acts as a policy over a constrained set of structural choices. The engine redraws the circuit and checks the result against the input netlist and the verified draft. GUARD passed connectivity and geometry checks on all 152 circuits. On the 85 circuits where both GUARD and Weave passed and drew all eligible connections explicitly, GUARD produced 80.7% fewer crossings and 77.8% fewer bends in total. GPT-6.2-Sol passed on 89.5% of circuits when drawing directly. With deterministic routing, all three models tested in both modes exceeded 91%. On 113 circuits with unresolved choices, the gate prevented 26 regressions and yielded improvements on 23 circuits with GPT-6.3-Astra. GUARD exports interactive SVG and generates editable OpenAccess schematics in Cadence Virtuoso via SKILL given the target PDK symbols.",
-      "url": "https://arxiv.org/abs/2612.40264v1",
+      "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+      "url": "https://arxiv.org/abs/2612.41368v1",
       "source": "arXiv AI radar",
       "source_kind": "ai_radar",
-      "published": "2026-12-24T11:53:22+08:00",
-      "updated": "2026-12-24T11:53:22+08:00",
+      "published": "2026-12-25T02:21:59+08:00",
+      "updated": "2026-12-25T02:21:59+08:00",
       "categories": [
         "cs.AI"
       ],
@@ -1739,31 +1225,82 @@
       ],
       "noise_tags": [],
       "matched_keywords": [
-        "foundation model"
+        "LLM"
       ],
       "analysis": {
-        "zh_summary": "A netlist specifies which terminals connect, but leaves the drawing to the engineer.",
+        "zh_summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.",
         "why_relevant": "匹配关注项：AI/知识库/模型架构。",
-        "method_or_signal": "foundation model",
+        "method_or_signal": "LLM",
         "suggested_action": "相关性中等，适合保留链接后续筛选。"
       },
       "ai_blocked": false
     },
     {
-      "uid": "arxiv:2612.40152v1",
-      "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+      "uid": "arxiv:2612.41338v1",
+      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
       "authors": [
-        "Chaerin Kong",
-        "Nojun Kwak"
+        "Mingzhi Zhang",
+        "Weijian Luo",
+        "Tianyang Hu",
+        "Jun S. Liu"
       ],
-      "abstract": "Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key factor in understanding this discrepancy. Across five benchmarks, nine image degradation types, three severity levels and seven multimodal large language models, CoT better preserves accuracy than direct responses under image degradation, with gains that grow with severity. A paired-image analysis further shows that CoT increasingly preserves sensitivity to answer-changing visual differences under stronger degradation, supporting improved utilization of visual evidence. Further analysis of Gemma 3, Llama 3.2 and InternVL3 reveals differences in their reliance on reasoning traces and in the relationship between visual observation support and final answer correctness. We test this behavioral diagnosis through Observe-Align, a minimal intervention targeting unsupported observations and reasoning-answer inconsistencies. Our analysis shows that the intervention increases supported observations and reduces misalignment between reasoning and the final answer. Our findings clarify when explicit reasoning helps with imperfect visual evidence and how its behavioral bottlenecks can be addressed.",
-      "url": "https://arxiv.org/abs/2612.40152v1",
+      "abstract": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence. We introduce CDLM-Solver, a training-free sampler that produces significantly better text from the same pretrained models with far fewer function evaluations (NFEs). By extrapolating changes in the model's predictions, CDLM-Solver strengthens feedback between positions. In a simple two-token model, we show how this feedback exploits learned dependencies. When the model is still undecided, feedback can strengthen a preference for a compatible pair while weakening one for a mismatched pair. By measuring how strongly positions influence one another, we identify a narrow range of noise levels in which to concentrate network evaluations for few-step generation. On LangFlow-OpenWebText, CDLM-Solver generates 1024-token passages in just 16 NFEs, running 45 times faster than 1024-step native sampling while more than halving generative perplexity at higher within-sample entropy. Blind LLM evaluations also favor CDLM-Solver over native sampling on both OpenWebText and LM1B. CDLM-Solver further transfers to FLM and two additional in-house CDLMs.",
+      "url": "https://arxiv.org/abs/2612.41338v1",
       "source": "arXiv AI radar",
       "source_kind": "ai_radar",
-      "published": "2026-12-24T09:34:33+08:00",
-      "updated": "2026-12-24T09:34:33+08:00",
+      "published": "2026-12-25T01:59:09+08:00",
+      "updated": "2026-12-25T01:59:09+08:00",
       "categories": [
+        "cs.LG",
         "cs.AI"
+      ],
+      "doi": "",
+      "journal": "arXiv",
+      "score": 28,
+      "priority": "related",
+      "area": "ai",
+      "tags": [
+        "AI/知识库/模型架构"
+      ],
+      "noise_tags": [],
+      "matched_keywords": [
+        "LLM"
+      ],
+      "analysis": {
+        "zh_summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising.",
+        "why_relevant": "匹配关注项：AI/知识库/模型架构。",
+        "method_or_signal": "LLM",
+        "suggested_action": "相关性中等，适合保留链接后续筛选。"
+      },
+      "ai_blocked": false
+    },
+    {
+      "uid": "arxiv:2612.41334v1",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "authors": [
+        "Xinyuan Xie",
+        "Zheng Yu",
+        "Ruijie Zhang",
+        "Yibo Feng",
+        "Peizheng Yuan",
+        "Yexing Zhang",
+        "Xinfei Deng",
+        "Shuncai Wang",
+        "Liang Zhang",
+        "Tian Ding",
+        "Xiang Li",
+        "Bingyi Jing",
+        "Benyou Wang"
+      ],
+      "abstract": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.",
+      "url": "https://arxiv.org/abs/2612.41334v1",
+      "source": "arXiv AI radar",
+      "source_kind": "ai_radar",
+      "published": "2026-12-25T01:56:57+08:00",
+      "updated": "2026-12-25T01:56:57+08:00",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
       ],
       "doi": "",
       "journal": "arXiv",
@@ -1778,7 +1315,7 @@
         "large language model"
       ],
       "analysis": {
-        "zh_summary": "Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning.",
+        "zh_summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates.",
         "why_relevant": "匹配关注项：AI/知识库/模型架构。",
         "method_or_signal": "large language model",
         "suggested_action": "相关性中等，适合保留链接后续筛选。"
